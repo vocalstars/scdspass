@@ -1,0 +1,951 @@
+{
+  "schemaVersion": "1.0",
+  "checkedAt": "2026-12-09",
+  "sources": [
+    {
+      "id": "P-CTIS",
+      "title": "SCD0503 공식 CTIS 등록·상태 이력",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519502-12-00?lang=en",
+      "apiUrl": "https://euclinicaltrials.eu/ctis-public-api/retrieve/2024-519502-12-00",
+      "publisher": "EMA CTIS",
+      "publishedAt": "2026-11-25",
+      "dataAsOf": "2026-11-25",
+      "checkedAt": "2026-12-09",
+      "tier": "공식 임상등록부",
+      "scope": "공개 API 원문에서 현재 등록값, 국가별 상태 변경 이력, 모집 종료일, 임상 단계와 결과 필드 확인. 공식 프런트 코드에서 공개상태 5=Ongoing, recruitment ended 확인",
+      "caveat": "등록정보는 임상 의뢰자 신고와 규제 결정을 담는다. 변경 사유나 임상 성공을 증명하지 않는다.",
+      "localEvidence": "research/ctis-data.json"
+    },
+    {
+      "id": "P-NCT-INS",
+      "title": "SCD0503 / NCT07634770",
+      "url": "https://clinicaltrials.gov/study/NCT07634770",
+      "apiUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07634770",
+      "publisher": "ClinicalTrials.gov / US NLM",
+      "publishedAt": "2026-06-09",
+      "dataAsOf": "2026-06-09",
+      "checkedAt": "2026-12-09",
+      "tier": "공식 임상등록부",
+      "scope": "1상, 예정 16명, 무작위 교차설계, 2026년 10월 완료 예상, 결과 미게시",
+      "caveat": "6월 이후 미갱신인 Recruiting 표기를 12월 실제 모집 상황으로 사용하지 않는다. 의뢰자 제출자료이다.",
+      "localEvidence": "research/NCT07634770.json"
+    },
+    {
+      "id": "P-NCT-411",
+      "title": "SCD411 3상 / NCT04480463",
+      "url": "https://clinicaltrials.gov/study/NCT04480463",
+      "apiUrl": "https://clinicaltrials.gov/api/v2/studies/NCT04480463",
+      "publisher": "ClinicalTrials.gov / US NLM",
+      "publishedAt": "2023-10-10",
+      "dataAsOf": "2023-10-10",
+      "checkedAt": "2026-12-09",
+      "tier": "공식 임상등록부",
+      "scope": "3상 완료, 576명 등록, 2022-09-08 종료, 결과 게시",
+      "caveat": "제품의 모든 국가 허가·판매를 의미하지 않는다.",
+      "localEvidence": "research/NCT04480463.json"
+    },
+    {
+      "id": "P-EUCTR",
+      "title": "SCD411 3상 공식 결과 / EudraCT 2019-004132-37",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004132-37/results",
+      "publisher": "EU Clinical Trials Register",
+      "publishedAt": "2023-07-16",
+      "dataAsOf": "2023-07-16",
+      "checkedAt": "2026-12-09",
+      "tier": "공식 임상결과 등록부",
+      "scope": "3상 결과 및 분석군·시험 종료일",
+      "caveat": "무작위 배정 576명과 실제 투약·분석 573명은 다른 분모다. 등록 결과의 95% 신뢰구간과 논문의 90% 신뢰구간을 혼합하지 않는다.",
+      "webRef": "turn172927158view4"
+    },
+    {
+      "id": "P-PAPER",
+      "title": "SCD411과 아일리아의 유효성·안전성 비교 논문",
+      "url": "https://www.nature.com/articles/s41598-024-65815-6",
+      "publisher": "Scientific Reports",
+      "publishedAt": "2024-06-26",
+      "dataAsOf": "2022-09-08",
+      "checkedAt": "2026-12-09",
+      "tier": "동료심사 논문 / 회사 지원 연구",
+      "scope": "8주 BCVA 동등성 결과, 52주 관찰, 연구비와 이해상충 공개",
+      "caveat": "삼천당제약 연구비 지원 및 회사 소속 저자 포함. 학술지 게재와 회사와 무관한 독립 재현은 구분한다.",
+      "webRef": "turn398068118view0"
+    },
+    {
+      "id": "P-NCT-PFS",
+      "title": "SCD411 PFS 사용성 2상 / NCT07501052",
+      "url": "https://clinicaltrials.gov/study/NCT07501052",
+      "apiUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07501052",
+      "publisher": "ClinicalTrials.gov / US NLM",
+      "publishedAt": "2026-06-08",
+      "dataAsOf": "2026-06-08",
+      "checkedAt": "2026-12-09",
+      "tier": "공식 임상등록부",
+      "scope": "PFS 사용성 평가, 단일군 33명, 2026-06-01 완료, 결과 미게시",
+      "caveat": "SCD411 본체의 3상 또는 고용량 8mg 개발과 별도 시험이다.",
+      "localEvidence": "research/NCT07501052.json"
+    },
+    {
+      "id": "P-Q3",
+      "title": "삼천당제약 2026년 3분기보고서 연구개발 현황",
+      "url": "https://kind.krx.co.kr/external/2026/11/13/001615/20261113003459/11013.htm",
+      "publisher": "삼천당제약 / KRX KIND",
+      "publishedAt": "2026-11-13",
+      "dataAsOf": "2026-09-30 (일부 후속사건 포함)",
+      "checkedAt": "2026-12-09",
+      "tier": "법정 공시 / 회사 자료",
+      "scope": "18개 파이프라인 이력표, SCD0509 코드 변경, SCD311 개발 중단, 대만 특허 등록·이전 공시",
+      "caveat": "공시되어 있다는 사실과 해외 기관에서 기술 효과·권리 상태를 독립 검증했다는 것은 구분한다.",
+      "localEvidence": "research/krx_q3_full.html"
+    },
+    {
+      "id": "P-IR",
+      "title": "삼천당제약 2026년 6월 NDR IR",
+      "url": "https://kind.krx.co.kr/external/dst/irReference/18773/SCD%20NDR_ENG%282026.06%29.pdf",
+      "publisher": "삼천당제약 / KRX KIND",
+      "publishedAt": "2026-06",
+      "dataAsOf": "2026-06",
+      "checkedAt": "2026-12-09",
+      "tier": "회사 IR / 전망",
+      "scope": "S-PASS·장기지속형·SC 구상 및 회사 일정. 14·18·20·22·24·26·28·30·31쪽 직접 확인",
+      "caveat": "IR의 목표 파트너 명단은 계약 상대가 아니다. SC 파트너·계약조건 비공개. 동물자료·BE 그래프·예상 일정은 허가나 상업 매출 증거가 아니다.",
+      "localEvidence": "research/SCD_NDR_202606.pdf",
+      "webRef": "turn198430318search53"
+    },
+    {
+      "id": "P-LAI",
+      "title": "티온랩 4주 장기지속형 세마글루타이드 기술도입 계약",
+      "url": "https://kind.krx.co.kr/external/2026/05/21/000989/20260520002059/92008.htm",
+      "publisher": "삼천당제약 / KRX KIND",
+      "publishedAt": "2026-05-21",
+      "dataAsOf": "2026-05-21",
+      "checkedAt": "2026-12-09",
+      "tier": "거래소 공시 / 회사 자료",
+      "scope": "한국 제외 독점 실시권의 조건부 라이선스인, 계약금액·마일스톤 비공개",
+      "caveat": "수입 기술의 권리 도입이며 기술수출 매출이 아니다. 개발·허가 실패 등에 따른 해지 가능성 기재.",
+      "webRef": "turn263438072view1"
+    },
+    {
+      "id": "P-WO",
+      "title": "WO2025255759A1 미셀 복합체 국제공개 문헌",
+      "url": "https://patents.google.com/patent/WO2025255759A1/en",
+      "officialUrl": "https://patentscope.wipo.int/search/en/WO2025255759",
+      "publisher": "WIPO 공개문헌 / Google Patents 재현",
+      "publishedAt": "2025-12-18",
+      "dataAsOf": "2025-12-18",
+      "checkedAt": "2026-12-09",
+      "tier": "특허 공개문헌",
+      "scope": "PCT/CN2024/098858, 2024-06-13 출원, 인슐린·리라글루타이드·세마글루타이드 관련 실시예",
+      "caveat": "Google 표시 법적 상태·현재 권리자는 확정 판단에 사용하지 않는다. WIPO 최신 명의·국가단계 심사원부는 이번 조사에서 미확보. PCT 공개는 등록이 아니다.",
+      "webRef": "turn263438072view0"
+    },
+    {
+      "id": "P-OLDWO",
+      "title": "WO2021029467A1 과거 경구 고형제 국제공개 문헌",
+      "url": "https://patents.google.com/patent/WO2021029467A1/en",
+      "officialUrl": "https://patentscope.wipo.int/search/en/WO2021029467",
+      "publisher": "WIPO 공개문헌 / Google Patents 재현",
+      "publishedAt": "2021-02-18",
+      "dataAsOf": "2021-02-18",
+      "checkedAt": "2026-12-09",
+      "tier": "특허 공개문헌",
+      "scope": "삼천당 명의 과거 경구 인슐린 제형 출원 식별",
+      "caveat": "Google의 Ceased 표기만으로 전체 플랫폼 권리 소멸을 단정하지 않는다. 최신 패밀리·국가별 원부 대조 필요.",
+      "webRef": "turn349040784view0"
+    },
+    {
+      "id": "P-USPAT",
+      "title": "US10646546B2 아플리버셉트 안과 조성물 등록문헌",
+      "url": "https://patents.google.com/patent/US10646546B2/en",
+      "publisher": "USPTO 등록문헌 / Google Patents 재현",
+      "publishedAt": "2020-05-12",
+      "dataAsOf": "2020-05-12",
+      "checkedAt": "2026-12-09",
+      "tier": "특허 등록문헌",
+      "scope": "삼천당 아플리버셉트 조성물의 미국 등록문헌 식별",
+      "caveat": "조성물 등록과 경쟁사 특허를 침해하지 않을 자유(FTO)는 별도다. 예상 만료일을 확정 일정으로 채택하지 않는다.",
+      "webRef": "turn349040784view1"
+    },
+    {
+      "id": "P-AU",
+      "title": "IP Australia AU2024448955 공식 조회 위치",
+      "url": "https://ipsearch.ipaustralia.gov.au/patents/2024448955",
+      "publisher": "IP Australia",
+      "publishedAt": null,
+      "dataAsOf": null,
+      "checkedAt": "2026-12-09",
+      "tier": "공식 특허기관 / 내용 확인 제한",
+      "scope": "공식 조회 URL 확보",
+      "caveat": "동적 페이지로 상세 원부를 확보하지 못함. 국내단계 진입·명의·권리 유효기간의 확정 근거로 채택하지 않음.",
+      "accessStatus": "limited",
+      "webRef": "turn551398073view0"
+    },
+    {
+      "id": "P-EMA-TERMS",
+      "title": "CTIS public portal summary — 임상 상태 용어",
+      "url": "https://www.ema.europa.eu/en/documents/other/clinical-trial-information-system-ctis-public-portal-summary_en.pdf",
+      "publisher": "EMA",
+      "publishedAt": "2024",
+      "dataAsOf": "2024",
+      "checkedAt": "2026-12-09",
+      "tier": "규제기관 안내",
+      "scope": "모집 종료·시험 종료 등 등록 상태 용어 구분",
+      "caveat": "용어 설명은 특정 시험의 종료 원인이나 성공 여부를 설명하지 않는다.",
+      "webRef": "turn219913316search10"
+    }
+  ],
+  "pipelines": [
+    {
+      "id": "scd411",
+      "name": "SCD411 · 아일리아 2mg 바이오시밀러",
+      "modality": "바이오시밀러 / 안과 주사",
+      "indication": "습성 황반변성 등 망막질환",
+      "status": "3상 결과 공개 · 국가별 허가·상업화 진행",
+      "statusCode": "commercial",
+      "evidenceLevel": "공식 임상결과 + 논문 + 공시",
+      "summary": "3상 결과가 공개된 핵심 상업화 자산. 허가·출시·판매는 국가별로 확인한다.",
+      "independent": "공식 임상등록부 3상 완료 및 결과 공개, 동료심사 논문 확인.",
+      "companyClaim": "3분기보고서의 상업화 현황은 글로벌 표에서 국가별 외부 근거와 대조.",
+      "nextEvidence": "국가별 순매출, 출하 수량, 실제 처방·보험 청구, 매출총이익과 현금 회수",
+      "risks": [
+        "바이오시밀러 경쟁에 따른 가격 하락",
+        "8mg 아일리아·파리시맙으로 치료 전환",
+        "파트너 유통력과 특허분쟁"
+      ],
+      "competitors": [
+        "Eylea 2mg",
+        "Eylea HD 8mg",
+        "Vabysmo",
+        "기타 aflibercept 바이오시밀러"
+      ],
+      "valuationRule": "국가별 허가 확률과 판매 채택 확률을 분리. SCD411 PFS를 별도 시장 전체로 중복 합산하지 않는다.",
+      "sourceIds": [
+        "P-NCT-411",
+        "P-EUCTR",
+        "P-PAPER",
+        "P-Q3"
+      ],
+      "updatedAt": "2026-12-09",
+      "registryIds": [
+        "NCT04480463",
+        "2019-004132-37"
+      ]
+    },
+    {
+      "id": "scd411-pfs",
+      "name": "SCD411 PFS · 프리필드시린지",
+      "modality": "투여기기 / 제형 확장",
+      "indication": "SCD411 사용성",
+      "status": "별도 사용성 2상 완료 · 결과 미게시",
+      "statusCode": "clinical",
+      "evidenceLevel": "공식 임상등록부",
+      "summary": "단일군 33명 사용성 시험. 2026-06-01 완료로 등록되어 있으나 공개 결과는 없다.",
+      "independent": "NCT07501052 API에서 Phase 2·COMPLETED·33명·hasResults=false 확인.",
+      "companyClaim": "국가별 PFS 허가·출시는 별도 검증.",
+      "nextEvidence": "사용성 결과와 해당 국가 PFS 허가문서",
+      "risks": [
+        "완료 등록만으로 성능·규제 수용을 단정할 수 없음"
+      ],
+      "competitors": [
+        "오리지널·경쟁 바이오시밀러 PFS"
+      ],
+      "valuationRule": "SCD411 매출의 용기 구성 및 채택 가정에 반영.",
+      "sourceIds": [
+        "P-NCT-PFS"
+      ],
+      "updatedAt": "2026-06-08",
+      "registryIds": [
+        "NCT07501052"
+      ]
+    },
+    {
+      "id": "scd411-hd",
+      "name": "SCD411 HD · 아일리아 8mg 바이오시밀러",
+      "modality": "고용량 바이오시밀러",
+      "indication": "망막질환",
+      "status": "임상시료 생산 / 임상 준비 (회사 공시)",
+      "statusCode": "development",
+      "evidenceLevel": "회사 공시",
+      "summary": "2mg SCD411과 개발 단계를 분리해 추적한다.",
+      "independent": "이번 조사에서 해당 8mg 제품의 임상 결과·품목허가 독립 원문은 미확보.",
+      "companyClaim": "3분기보고서에 임상시료 생산 단계로 기재.",
+      "nextEvidence": "정식 임상등록번호, 시험계획 승인, 비교임상 설계",
+      "risks": [
+        "고농도 제형의 품질·안정성",
+        "후발 경쟁과 개발 지연"
+      ],
+      "competitors": [
+        "Eylea HD 8mg",
+        "Vabysmo"
+      ],
+      "valuationRule": "2mg의 임상 성공 확률·현금흐름을 그대로 전용하지 않는다.",
+      "sourceIds": [
+        "P-Q3"
+      ],
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "spass",
+      "name": "S-PASS · 경구 약물전달 플랫폼",
+      "modality": "플랫폼",
+      "indication": "펩타이드·단백질의 경구 전달",
+      "status": "물질별 검증 단계가 다름",
+      "statusCode": "platform",
+      "evidenceLevel": "공시·특허문헌·파이프라인별 임상",
+      "summary": "플랫폼 이름 하나로 모든 약물의 생체이용률·안전성·상업성을 검증한 것으로 취급하지 않는다.",
+      "independent": "경구 인슐린 1상 등록과 공개 특허문헌은 확인. 전체 플랫폼의 범용적 임상 유효성은 별도 검증 대상.",
+      "companyClaim": "여러 분자의 경구 전환·특허 비침해 제형을 주장.",
+      "nextEvidence": "물질별 사람 PK/PD, 용량 변동성, 음식 영향, 반복투여 안전성, 제조 재현성",
+      "risks": [
+        "동물 결과의 사람 재현 실패",
+        "흡수 편차와 용량 부담",
+        "특허 범위·권리 귀속·경쟁사 FTO"
+      ],
+      "competitors": [
+        "기존 경구 GLP-1 제형",
+        "비펩타이드 경구 GLP-1 후보",
+        "다른 경구 펩타이드 전달기술"
+      ],
+      "valuationRule": "개별 제품 rNPV와 플랫폼 가치의 중복 합산을 피한다.",
+      "sourceIds": [
+        "P-CTIS",
+        "P-WO",
+        "P-Q3",
+        "P-IR"
+      ],
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "scd0503",
+      "name": "SCD0503 · 경구용 인슐린",
+      "modality": "S-PASS / 개량신약",
+      "indication": "현재 등록 시험: 제1형 당뇨병",
+      "status": "1상 등록 · 모집 종료 · 결과 미게시",
+      "statusCode": "clinical",
+      "evidenceLevel": "공식 CTIS·ClinicalTrials.gov",
+      "summary": "CTIS에 10월 Ended 뒤 11월 Authorised 이력이 있다. 현재 활성 시험기간에는 종료일이 없다.",
+      "independent": "임상 1상·16명 등록 계획·2026-08-25 모집 종료 확인. CTIS 공개 결과 필드는 비어 있다.",
+      "companyClaim": "후속 2·3상 및 적응증 확대 일정은 회사 목표로 별도 표시.",
+      "nextEvidence": "상대 생체이용률·생체효력, 사람 PK/PD·안전성 결과, 상태 정정 이유, 후속 시험 승인",
+      "risks": [
+        "초기 소규모 시험의 한계",
+        "흡수 개인차·음식 영향·저혈당 위험",
+        "추가 임상·허가·자금 소요"
+      ],
+      "competitors": [
+        "속효성·지속형 주사용 인슐린",
+        "기타 경구 인슐린 개발 후보"
+      ],
+      "valuationRule": "이번 1상을 성공으로 놓지 않는다. 결과 공개 전 기본값은 검증되지 않은 사용자 시나리오이다.",
+      "sourceIds": [
+        "P-CTIS",
+        "P-NCT-INS",
+        "P-Q3"
+      ],
+      "updatedAt": "2026-11-25",
+      "registryIds": [
+        "2024-519502-12-00",
+        "NCT07634770"
+      ]
+    },
+    {
+      "id": "scd0509",
+      "name": "SCD0509 · 경구 세마글루타이드",
+      "modality": "S-PASS / 경구 GLP-1 제네릭 개발",
+      "indication": "당뇨·비만",
+      "status": "BE-Study 완료 (회사 공시)",
+      "statusCode": "company",
+      "evidenceLevel": "회사 공시 / IR",
+      "summary": "공시의 BE 완료와 독립적인 허가·판매 확인을 구분한다. 과거 코드 SCD0506과 동일 과제이다.",
+      "independent": "이번 조사에서 상세 BE 보고서·규제기관 최종 허가문서는 미확보.",
+      "companyClaim": "회사 공시가 생물학적동등성 시험 완료 및 허가 신청 계획을 제시.",
+      "nextEvidence": "시험 설계·표본수·통계 신뢰구간, 식후·공복 조건, 국가별 신청·허가, 최종 계약 조건",
+      "risks": [
+        "생동성의 국가별 규제 수용",
+        "성분·제형 특허와 출시 가능일",
+        "가격 경쟁·시장 세분화·파트너 실행"
+      ],
+      "competitors": [
+        "Rybelsus",
+        "경구 semaglutide 계열",
+        "기타 경구 GLP-1 개발사"
+      ],
+      "valuationRule": "파트너 최종 판매액 전체를 삼천당 매출로 넣지 않는다. 당뇨·비만 및 용량별 시장을 중복 집계하지 않는다.",
+      "sourceIds": [
+        "P-Q3",
+        "P-IR"
+      ],
+      "updatedAt": "2026-11-13",
+      "aliases": [
+        "SCD0506"
+      ]
+    },
+    {
+      "id": "oral-tirzepatide",
+      "name": "경구 티르제파타이드",
+      "modality": "경구 제형 개발",
+      "indication": "당뇨·비만",
+      "status": "비임상·사람 시험 계획 (회사 IR)",
+      "statusCode": "company",
+      "evidenceLevel": "회사 IR",
+      "summary": "개발 구상과 임상 진입을 구분해 표시.",
+      "independent": "정식 임상 결과·허가 원문 미확보.",
+      "companyClaim": "2026년 동물자료와 사람 파일럿 계획, 2027년 IND 목표.",
+      "nextEvidence": "시험 등록, 사람 PK·안전성 자료, 규제기관 합의",
+      "risks": [
+        "규제 경로 불확실성",
+        "물질 특허·제형 성능",
+        "높은 경구 투여량과 경제성"
+      ],
+      "competitors": [
+        "주사용 tirzepatide",
+        "경구 비만치료제"
+      ],
+      "valuationRule": "초기 옵션으로 별도 처리; 기존 GLP-1 제품 매출과 중복 금지.",
+      "sourceIds": [
+        "P-IR"
+      ],
+      "updatedAt": "2026-06"
+    },
+    {
+      "id": "sc-antibodies",
+      "name": "키트루다·옵디보 SC 제형",
+      "modality": "항체 + 히알루로니다제 피하주사",
+      "indication": "면역항암제",
+      "status": "전략·파트너 논의 단계 (회사 IR)",
+      "statusCode": "company",
+      "evidenceLevel": "회사 IR",
+      "summary": "SC 전환 구상을 등록 임상이나 체결된 글로벌 기술수출로 표시하지 않는다.",
+      "independent": "이번 조사에서 제품 임상번호·효능 결과·확정 기술수출 공시는 미확보.",
+      "companyClaim": "비공개 전략 파트너의 rHuPH20과 항체 결합 구상.",
+      "nextEvidence": "파트너 실명·권리 범위, 정식 계약, 임상등록, 제품 동등성·면역원성 자료",
+      "risks": [
+        "효소·항체·제형별 특허",
+        "기존 SC 제품과 경쟁",
+        "파트너·규제 경로 미확정"
+      ],
+      "competitors": [
+        "오리지널 SC 면역항암제",
+        "기존 히알루로니다제 플랫폼"
+      ],
+      "valuationRule": "계약 확정 전 로열티율을 사실값으로 입력하지 않는다.",
+      "sourceIds": [
+        "P-IR"
+      ],
+      "updatedAt": "2026-06"
+    },
+    {
+      "id": "oral-antibodies",
+      "name": "경구 항체 · SCD0513 펨브롤리주맙 등",
+      "modality": "S-PASS / 초기 제형연구",
+      "indication": "항암 등 플랫폼 확장 구상",
+      "status": "제형개발·동물 PK 제시 (회사 IR)",
+      "statusCode": "company",
+      "evidenceLevel": "회사 IR",
+      "summary": "혈중 검출·동물 PK는 사람 항암 유효성 또는 경구 유지요법 성립의 증거가 아니다.",
+      "independent": "사람 임상 결과 미확보.",
+      "companyClaim": "마우스 경구 펨브롤리주맙 PK 및 항체 적용 가능성 제시.",
+      "nextEvidence": "독립 검증 가능한 시험자료, 활성 약물 확인, 비임상 독성 및 사람 노출",
+      "risks": [
+        "항체 흡수와 활성 유지",
+        "임상 효과·면역원성",
+        "제조·복용량 경제성"
+      ],
+      "competitors": [
+        "주사용 항체 치료",
+        "다른 경구 항체 전달기술"
+      ],
+      "valuationRule": "본 모델 기본가치는 0으로 두고 별도 사용자 옵션으로만 평가 가능.",
+      "sourceIds": [
+        "P-IR"
+      ],
+      "updatedAt": "2026-06"
+    },
+    {
+      "id": "lai-sema",
+      "name": "4주 장기지속형 세마글루타이드",
+      "modality": "장기지속형 주사제 / 기술도입",
+      "indication": "비만",
+      "status": "티온랩 조건부 라이선스인 공시",
+      "statusCode": "development",
+      "evidenceLevel": "거래소 계약 공시",
+      "summary": "한국 제외 권리 도입 계약이며 초기 현금 유출과 향후 지급 의무를 함께 본다.",
+      "independent": "기술도입 공시는 확인. 임상·허가 성공은 별도.",
+      "companyClaim": "해외 개발·제조·허가·상업화 독점 실시권 및 서브라이선싱 권리.",
+      "nextEvidence": "임상 단계, 국가별 승인, 기술료 지급 조건, 제조 검증",
+      "risks": [
+        "초기 방출·노출 제어",
+        "개발 실패·계약 해지",
+        "기술료와 수익배분 부담"
+      ],
+      "competitors": [
+        "주 1회 GLP-1",
+        "장기지속형 GLP-1 개발 후보"
+      ],
+      "valuationRule": "라이선스인 비용·마일스톤·로열티를 미공개 임의 확정값으로 쓰지 않는다.",
+      "sourceIds": [
+        "P-LAI"
+      ],
+      "updatedAt": "2026-05-21"
+    },
+    {
+      "id": "lai-other",
+      "name": "류프로렐린 데포·리포좀 주사제",
+      "modality": "장기지속형·복합 주사제",
+      "indication": "전립선암·자궁내막증 / 항진균 / 항암",
+      "status": "본계약 추진·협의 (회사 IR)",
+      "statusCode": "company",
+      "evidenceLevel": "회사 IR",
+      "summary": "Term Sheet와 최종 본계약을 구분해 추적한다.",
+      "independent": "이번 조사에서 확정된 후속 본계약·상업화 원문은 미확보.",
+      "companyClaim": "류프로렐린 데포 및 암포테리신 B·이리노테칸 리포좀 개발·파트너 논의.",
+      "nextEvidence": "계약 최종 체결, 권리 범위, 기술이전·허가의 실제 진행",
+      "risks": [
+        "복잡 제형의 생산·품질",
+        "계약 전환 실패",
+        "시장·공급 수익성"
+      ],
+      "competitors": [
+        "기존 데포·리포좀 제형"
+      ],
+      "valuationRule": "조건부 사업으로 분리하고 본계약 미확인 상태를 유지한다.",
+      "sourceIds": [
+        "P-IR"
+      ],
+      "updatedAt": "2026-06"
+    },
+    {
+      "id": "legacy-development",
+      "name": "조영제·희귀질환·국내 점안제 후속 개발",
+      "modality": "제네릭 및 개량 제형",
+      "indication": "MRI / PKU / 안과 등",
+      "status": "품목별 제형개발·임상·허가신청",
+      "statusCode": "development",
+      "evidenceLevel": "회사 공시",
+      "summary": "부수 개발과제도 누락하지 않고 공시 이력표로 관리한다.",
+      "independent": "국내 허가·임상 원부는 항목별 추가 대조 대상.",
+      "companyClaim": "SCD0501·0502 조영제 기술이전, SCD0504 제형개발, 타플로탄S 3상 등.",
+      "nextEvidence": "제조소 GMP 후속조치, 파트너 실행, 허가 원문",
+      "risks": [
+        "제조소·파트너 지연",
+        "제네릭 가격 경쟁"
+      ],
+      "competitors": [
+        "동일 성분·적응증 제품"
+      ],
+      "valuationRule": "기존 사업과 추가 제품의 순증분 현금흐름을 구분.",
+      "sourceIds": [
+        "P-Q3"
+      ],
+      "updatedAt": "2026-11-13"
+    }
+  ],
+  "disclosedRegister": [
+    {
+      "id": "P-001",
+      "product": "SCD311",
+      "stage": "개발 중단",
+      "note": "안구건조증; 2019년 반기 이후 보류, 이후 연구개발 미진행"
+    },
+    {
+      "id": "P-002",
+      "product": "SCD411",
+      "stage": "상업화 / 판매 중"
+    },
+    {
+      "id": "P-003",
+      "product": "SCD0501",
+      "stage": "제형개발·기술이전 완료"
+    },
+    {
+      "id": "P-004",
+      "product": "SCD0502",
+      "stage": "허가신청용 제품 생산·기술이전 완료"
+    },
+    {
+      "id": "P-005",
+      "product": "SCD0503",
+      "stage": "임상 1상"
+    },
+    {
+      "id": "P-006",
+      "product": "SCD0509",
+      "stage": "BE-Study 완료",
+      "note": "과거 SCD0506과 동일 과제"
+    },
+    {
+      "id": "P-007",
+      "product": "SCD0504",
+      "stage": "제형개발 완료 / 파트너링 협의"
+    },
+    {
+      "id": "P-008",
+      "product": "타플로탄S점안액(1회용)",
+      "stage": "임상 3상"
+    },
+    {
+      "id": "P-009",
+      "product": "SCD-2K029/2K030",
+      "stage": "품목허가 획득 (2026.07)"
+    },
+    {
+      "id": "P-010",
+      "product": "SCD-2K004/2K028",
+      "stage": "품목허가 신청"
+    },
+    {
+      "id": "P-011",
+      "product": "SCD411 HD",
+      "stage": "임상시료 생산"
+    },
+    {
+      "id": "P-012",
+      "product": "SCD-2K009/2K034/2K035",
+      "stage": "IND 승인 (2026.10.16)"
+    },
+    {
+      "id": "P-013",
+      "product": "SCD-2K010/2K033",
+      "stage": "제형·공정개발 완료"
+    },
+    {
+      "id": "P-014",
+      "product": "SCD-2K002/2K027",
+      "stage": "2K002 허가 / 2K027 심사"
+    },
+    {
+      "id": "P-015",
+      "product": "SCD-3K011",
+      "stage": "기술이전 / PO 생산 완료"
+    },
+    {
+      "id": "P-016",
+      "product": "SCD-3K012",
+      "stage": "기술이전 / 제형개발 완료"
+    },
+    {
+      "id": "P-017",
+      "product": "SCD-3K013",
+      "stage": "제형개발"
+    },
+    {
+      "id": "P-018",
+      "product": "SCD-3K014",
+      "stage": "제형개발"
+    }
+  ],
+  "registerSourceIds": [
+    "P-Q3"
+  ],
+  "registerCaveat": "2026년 3분기 회사의 연구개발 이력표. 임상·허가 각 항목을 규제기관에서 모두 독립 재확인한 목록은 아니다. 공시 이력표와 IR의 추가 탐색 과제 범위는 일치하지 않는다.",
+  "trials": [
+    {
+      "id": "2024-519502-12-00",
+      "pipelineId": "scd0503",
+      "registry": "CTIS",
+      "phase": "I",
+      "status": "Ongoing, recruitment ended / 진행 중·모집 종료",
+      "participants": 16,
+      "participantType": "등록 계획",
+      "startDate": "2026-05-29",
+      "recruitmentEndDate": "2026-08-25",
+      "actualEndDate": null,
+      "resultsPosted": false,
+      "sourceUpdatedAt": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-03-18",
+          "field": "trialStatus",
+          "value": "Under evaluation",
+          "kind": "등록 이력"
+        },
+        {
+          "date": "2026-05-28",
+          "field": "trialStatus",
+          "value": "Authorised",
+          "kind": "등록 이력"
+        },
+        {
+          "date": "2026-10-20",
+          "field": "trialStatus",
+          "value": "Ended",
+          "kind": "등록 이력",
+          "note": "당시 시험기간의 종료일 2026-10-18"
+        },
+        {
+          "date": "2026-11-24",
+          "field": "trialStatus",
+          "value": "Authorised",
+          "kind": "등록 이력",
+          "note": "2026-11-25 공개본에서 확인. 현재 활성 시험기간에 종료일 없음"
+        }
+      ],
+      "interpretation": "현재 공개 상태는 진행 중·모집 종료이며 단계는 1상이다. 상태 정정 자체가 2상 승인·임상 재투약·성공·실패를 의미하지 않는다. 변경 사유와 결과 발표일은 원문에서 확인되지 않는다.",
+      "sourceIds": [
+        "P-CTIS"
+      ],
+      "rawAdministrativeStatus": "Authorised",
+      "publicStatusCode": 5
+    },
+    {
+      "id": "NCT07634770",
+      "pipelineId": "scd0503",
+      "registry": "ClinicalTrials.gov",
+      "phase": "1",
+      "status": "RECRUITING (2026-06-09 기록)",
+      "participants": 16,
+      "participantType": "예정",
+      "startDate": "2026-05-29",
+      "estimatedCompletion": "2026-10",
+      "resultsPosted": false,
+      "sourceUpdatedAt": "2026-06-09",
+      "interpretation": "오래된 등록값. 10월은 예상 완료 시점으로 결과 발표 약속이 아니다. 최신 CTIS 모집 종료 정보와 갱신 시점 차이를 함께 보여준다.",
+      "sourceIds": [
+        "P-NCT-INS",
+        "P-CTIS"
+      ]
+    },
+    {
+      "id": "NCT04480463",
+      "pipelineId": "scd411",
+      "registry": "ClinicalTrials.gov",
+      "phase": "3",
+      "status": "COMPLETED",
+      "participants": 576,
+      "participantType": "무작위 배정 / 실제 등록",
+      "startDate": "2020-08-13",
+      "actualEndDate": "2022-09-08",
+      "resultsPosted": true,
+      "resultsPostedDate": "2023-10-10",
+      "sourceUpdatedAt": "2023-10-10",
+      "interpretation": "투약·분석 대상 573명과 무작위 배정 576명을 구분. EU 등록부는 결과를 2023-07-16 먼저 공개.",
+      "sourceIds": [
+        "P-NCT-411",
+        "P-EUCTR"
+      ]
+    },
+    {
+      "id": "NCT07501052",
+      "pipelineId": "scd411-pfs",
+      "registry": "ClinicalTrials.gov",
+      "phase": "2",
+      "status": "COMPLETED",
+      "participants": 33,
+      "participantType": "실제 등록",
+      "startDate": "2026-05-13",
+      "primaryCompletion": "2026-05-27",
+      "actualEndDate": "2026-06-01",
+      "resultsPosted": false,
+      "sourceUpdatedAt": "2026-06-08",
+      "interpretation": "단일군 PFS 사용성 시험. 대규모 효능 동등성 3상과 성격이 다르다.",
+      "sourceIds": [
+        "P-NCT-PFS"
+      ]
+    }
+  ],
+  "patents": [
+    {
+      "id": "WO2025255759A1",
+      "title": "생물 복합체·미셀 복합체 및 제조법",
+      "type": "PCT 국제공개",
+      "status": "국제출원 공개 확인 / 국가별 등록 별도",
+      "priorityDate": "2024-06-13",
+      "filingDate": "2024-06-13",
+      "publicationDate": "2025-12-18",
+      "grantDate": null,
+      "owner": "공개문헌 원출원인 Summit Biotech; 회사는 출원인 변경 완료 공시",
+      "scope": "인슐린·리라글루타이드·세마글루타이드 관련 실시예 포함",
+      "limitation": "국제공개가 세계 공통의 특허 등록이나 사람 임상 효능 검증은 아니다. 최신 국가별 심사·권리자 원부는 추가 대조 필요.",
+      "sourceIds": [
+        "P-WO",
+        "P-Q3"
+      ]
+    },
+    {
+      "id": "TW I921816",
+      "title": "S-PASS 관련 대만 특허",
+      "type": "대만 등록 (회사 공시 기준)",
+      "status": "2026년 4월 등록·5월 명의 이전 회사 공시",
+      "grantDate": "2026-04",
+      "owner": "삼천당 명의 이전 (회사 공시)",
+      "scope": "국가별 권리 범위 확인 필요",
+      "limitation": "TIPO 최신 원부를 이번 조사에서 확보하지 못했다. 다른 국가의 등록·자유실시를 보장하지 않는다.",
+      "sourceIds": [
+        "P-Q3"
+      ]
+    },
+    {
+      "id": "AU2024448955",
+      "title": "호주 국내단계 추적 항목",
+      "type": "국가단계 조회",
+      "status": "공식 조회 URL 확보 / 상세 원부 미확인",
+      "grantDate": null,
+      "owner": null,
+      "scope": "업데이트 감시 대상",
+      "limitation": "언론·커뮤니티의 접수·만료 주장만으로 등록·소유권을 확정하지 않는다.",
+      "sourceIds": [
+        "P-AU"
+      ]
+    },
+    {
+      "id": "US10646546B2",
+      "title": "아플리버셉트 안과 조성물",
+      "type": "미국 등록문헌",
+      "status": "등록문헌 확인",
+      "filingDate": "2017-10-13",
+      "grantDate": "2020-05-12",
+      "owner": "Sam Chun Dang Pharm Co Ltd (등록문헌)",
+      "scope": "특정 조성물 청구항",
+      "limitation": "현재 연차료·무효·분쟁 및 원개발사 특허와의 FTO를 별도로 검토해야 한다.",
+      "sourceIds": [
+        "P-USPAT",
+        "P-Q3"
+      ]
+    },
+    {
+      "id": "WO2021029467A1",
+      "title": "과거 경구 고형 제형",
+      "type": "과거 PCT 국제공개",
+      "status": "과거 출원 / 현재 국가별 권리 재확인 필요",
+      "priorityDate": "2019-08-14",
+      "filingDate": "2019-08-14",
+      "publicationDate": "2021-02-18",
+      "grantDate": null,
+      "owner": "Sam Chun Dang Pharm Co Ltd (공개문헌)",
+      "scope": "과거 기술·권리 이력",
+      "limitation": "새 국제출원과 같은 특허로 합치지 않는다. 집계사이트의 Ceased만으로 모든 플랫폼 특허 소멸을 단정하지 않는다.",
+      "sourceIds": [
+        "P-OLDWO"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "SCD411 3상 비교 논문",
+      "date": "2024-06-26",
+      "product": "SCD411 2mg",
+      "result": "8주 BCVA 차이 -0.4 letters; 90% CI -1.6~0.9, 사전 동등성 범위 ±3.0 letters",
+      "sample": "576명 무작위 배정 / 573명 분석",
+      "funding": "삼천당제약 지원",
+      "independence": "동료심사 있음; 회사 자금·회사 저자·저자 이해상충 공개. 회사와 무관한 독립 재현 연구는 아님.",
+      "limits": "52주 관찰 및 드문 이상반응 검출력 한계. 다른 후보의 성공으로 일반화할 수 없음.",
+      "sourceIds": [
+        "P-PAPER"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2023-07-16",
+      "title": "SCD411 3상 EU 결과 게시",
+      "kind": "확인된 과거 사실",
+      "description": "EudraCT 결과 버전 v1 공개.",
+      "sourceIds": [
+        "P-EUCTR"
+      ]
+    },
+    {
+      "date": "2024-06-26",
+      "title": "SCD411 3상 논문 게재",
+      "kind": "확인된 과거 사실",
+      "description": "Scientific Reports에 비교 결과 게재.",
+      "sourceIds": [
+        "P-PAPER"
+      ]
+    },
+    {
+      "date": "2026-05-21",
+      "title": "4주 세마글루타이드 기술도입 공시",
+      "kind": "공시된 계약",
+      "description": "티온랩으로부터 한국 제외 권리 도입. 금액 비공개.",
+      "sourceIds": [
+        "P-LAI"
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "title": "SCD0503 1상 승인 기록",
+      "kind": "공식 등록 이력",
+      "description": "CTIS 독일 결정일. 품목허가와 구분.",
+      "sourceIds": [
+        "P-CTIS"
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "title": "SCD411 PFS 사용성 시험 완료 등록",
+      "kind": "공식 등록 이력",
+      "description": "33명 단일군 시험. 결과는 미게시.",
+      "sourceIds": [
+        "P-NCT-PFS"
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "title": "SCD0503 모집 종료",
+      "kind": "공식 등록 이력",
+      "description": "모집 종료와 임상 전체 종료는 별도.",
+      "sourceIds": [
+        "P-CTIS"
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "title": "CTIS에 Ended 상태 기록",
+      "kind": "공식 등록 이력",
+      "description": "과거 시험기간에 2026-10-18 종료일이 남아 있음.",
+      "sourceIds": [
+        "P-CTIS"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "CTIS 상태 Authorised로 변경",
+      "kind": "공식 등록 이력",
+      "description": "11월 25일 공개본에서 확인. 현재 활성 종료일 없음. 이유 미공개.",
+      "sourceIds": [
+        "P-CTIS"
+      ]
+    },
+    {
+      "date": "2027",
+      "title": "경구 인슐린 후속 데이터·경구 세마글루타이드 일부 시장 출시 목표",
+      "kind": "회사 제시 일정",
+      "description": "6월 IR 기준. 임상·허가·특허·계약 이행에 따라 변경 가능하며 달성 여부 별도 확인 필요.",
+      "sourceIds": [
+        "P-IR"
+      ]
+    },
+    {
+      "date": "2029",
+      "title": "경구 인슐린 3상 완료 목표",
+      "kind": "회사 제시 일정",
+      "description": "6월 IR 장기 계획. 승인·개발 성공을 전제한 확정 일정이 아님.",
+      "sourceIds": [
+        "P-IR"
+      ]
+    },
+    {
+      "date": "2031",
+      "title": "경구 세마글루타이드 미국·유럽·일본 판매 목표",
+      "kind": "회사 제시 일정",
+      "description": "6월 IR 계획. 국가별 허가와 권리 검토가 필요.",
+      "sourceIds": [
+        "P-IR"
+      ]
+    }
+  ],
+  "gaps": [
+    "SCD0503 1상 PK/PD·안전성 결과, CTIS 상태 정정 사유와 확정 발표일 미확인",
+    "SCD0509 BE 시험 전체 통계·규제기관 수용 결과 미확인",
+    "경구 티르제파타이드·경구 항체·SC 항체의 정식 임상결과 미확인",
+    "IR 목표 파트너와 확정 계약 상대 혼동 금지",
+    "S-PASS 최신 국가별 특허원부·권리자 변경·국제조사 의견·FTO 전수 검토 미완료",
+    "공식 등록부의 현재값과 과거값을 함께 보관하되 변경 이유를 추정하지 않음"
+  ],
+  "editorialNotes": [
+    "CTIS.eu는 이름이 비슷하지만 EMA의 euclinicaltrials.eu와 다른 제3자 서비스다. 본 데이터는 EMA 공개 API를 직접 읽었다.",
+    "임상 등록부에 게시되었다는 사실과 실험 자체의 독립 재현 여부는 별개다.",
+    "S-PASS, 개별 약물, 제형 확장을 SOTP에서 중복 평가하지 않는다.",
+    "모든 미확인 결과는 실패가 아니라 아직 검증되지 않았다는 의미다."
+  ]
+}

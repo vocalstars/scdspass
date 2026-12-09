@@ -1,0 +1,1599 @@
+{
+  "asOf": "2026-12-09",
+  "scope": "SCD411 글로벌 사업; 공개 1차 자료 조사",
+  "sources": [
+    {
+      "id": "G01",
+      "title": "AFLIVU Notice of Compliance",
+      "url": "https://health-products.canada.ca/noc-ac/nocInfo?lang=eng&no=35600",
+      "publisher": "Health Canada",
+      "publishedAt": "2025-06-26",
+      "dataAsOf": "2025-06-26",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "AFLIVU 바이알·PFS 품목허가, APOTEX INC, DIN 02554178·02554194",
+      "caveat": "캐나다 승인만 입증하며 판매량은 포함하지 않음",
+      "access": "공식 검색 색인 확인; 직접 열기 오류"
+    },
+    {
+      "id": "G02",
+      "title": "AFLIVU Drug Product Database — Marketed",
+      "url": "https://produits-sante.canada.ca/dpd-bdpp/info?code=104306&lang=eng",
+      "publisher": "Health Canada",
+      "publishedAt": null,
+      "dataAsOf": "2025-07-02",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "바이알 DIN 02554194의 Marketed 상태 및 최초 판매상태일",
+      "caveat": "규제 DB의 유통 상태이며 처방·판매 수량은 아님",
+      "access": "공식 검색 색인 확인; 직접 열기 오류"
+    },
+    {
+      "id": "G03",
+      "title": "Apotex receives Health Canada approval for Aflivu",
+      "url": "https://www.apotex.com/ca/en/news/news-release/2025/07/02/apotex-receives-health-canada-approval-for-aflivu---a-biosimilar-to-eylea---available-in-pre-filled-syringe-and-vial-formats",
+      "publisher": "Apotex",
+      "publishedAt": "2025-07-02",
+      "dataAsOf": "2025-07-02",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "파트너의 허가 및 바이알·PFS 공급 발표",
+      "caveat": "상업적 이해관계가 있는 파트너 발표",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G04",
+      "title": "Ontario OHIP INFOBulletin 251105 — Biosimilar Policy Update",
+      "url": "https://www.ontario.ca/document/ohip-infobulletins-2025/bulletin-251105-biosimilar-policy-update-transition-originator",
+      "publisher": "Ontario Ministry of Health",
+      "publishedAt": "2025-11",
+      "dataAsOf": "2026-05-28",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "Aflivu·Yesafili의 ODB 제한적 급여 및 Eylea 전환정책",
+      "caveat": "온타리오 공보험 조건이며 캐나다 전체 보험이나 실제 처방량과 같지 않음",
+      "access": "공식 검색 색인 확인; 직접 열기 오류"
+    },
+    {
+      "id": "G05",
+      "title": "Q2 FY27 — Apotex Health Corp financial release",
+      "url": "https://filecache.investorroom.com/mr5ir_apotex/155/Q2_FY27_Apotex_Health_Corp_Release_Nov_12_2026.pdf",
+      "publisher": "Apotex",
+      "publishedAt": "2026-11-12",
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "Brands & Biosimilars 분기 매출 증가 요인에 Aflivu를 포함",
+      "caveat": "Aflivu 단일 제품의 매출·판매량 또는 삼천당 귀속 매출은 미공개",
+      "access": "공식 PDF 검색 색인 확인"
+    },
+    {
+      "id": "G06",
+      "title": "Apotex launches RANVU — AFLIVU commercial statement",
+      "url": "https://investors.apotex.com/2026-11-30-Apotex-launches-RANVU-TM-%2C-Canadas-first-ranibizumab-biosimilar-available-in-vial-and-pre-filled-syringe-formats",
+      "publisher": "Apotex",
+      "publishedAt": "2026-11-30",
+      "dataAsOf": "2026-06",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "AFLIVU를 캐나다 aflibercept 바이오시밀러 매출 1위로 표현; IQVIA CDH Dollar Sales MAT June 2026 인용",
+      "caveat": "파트너의 IQVIA 인용 주장. 원데이터·점유율·수량 미공개; 전체 anti-VEGF 또는 aflibercept 시장 1위가 아님",
+      "access": "파트너 검색 색인 및 배포 보도자료 대조; 직접 열기 오류"
+    },
+    {
+      "id": "G07",
+      "title": "Vgenfli EPAR",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vgenfli",
+      "publisher": "European Medicines Agency",
+      "publishedAt": "2025-11-04",
+      "dataAsOf": "2026-10-19",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "EU 2025-08-14 품목허가, MAH Polpharma, 2 mg 투여용 바이알·PFS",
+      "caveat": "EU 허가는 국가별 가격·급여·출시를 입증하지 않음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G08",
+      "title": "Vgenfli public assessment report",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/vgenfli-epar-public-assessment-report_en.pdf",
+      "publisher": "European Medicines Agency",
+      "publishedAt": "2025-11-04",
+      "dataAsOf": "2025-06-19",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "SCD411 임상/품질/바이오시밀러 평가 및 2024-02-09 EMA 신청일",
+      "caveat": "보고서는 2 mg 제품에 관한 것. 8 mg 고용량·S-PASS 검증으로 확대할 수 없음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G09",
+      "title": "Vgenfli PFS Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/101643/smpc",
+      "publisher": "MDBiologics / emc",
+      "publishedAt": "2025-11-21",
+      "dataAsOf": "2025-10-14",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "영국 허가번호 PL29556/0018, 최초 허가 2025-10-14; MAH Polpharma, 현지 회사 MDBiologics",
+      "caveat": "허가권자가 제공하는 제품문서. NHS 순가격·실판매량은 확인되지 않음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G10",
+      "title": "VGENFLI official French price notice",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054144856",
+      "publisher": "French Official Journal / Légifrance",
+      "publishedAt": "2026-05-28",
+      "dataAsOf": "2026-05-28",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "바이알·PFS PFHT 212.05 EUR, PPTTC 248.21 EUR; Fresenius Kabi France",
+      "caveat": "2026-05 고시가격. 할인·리베이트 후 순가격이나 삼천당 공급단가와 다름",
+      "access": "공식 검색 색인 확인; 직접 열기 오류"
+    },
+    {
+      "id": "G11",
+      "title": "VGENFLI French reimbursement listing",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000054144193",
+      "publisher": "French Official Journal / Légifrance",
+      "publishedAt": "2026-05-28",
+      "dataAsOf": "2026-05-26",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "두 제형의 프랑스 보험등재 결정 및 급여 적응증",
+      "caveat": "급여 결정은 실판매량 증거가 아님; 고시 후 네 번째 날 효력",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G12",
+      "title": "PMDA approval list — aflibercept BS SCD",
+      "url": "https://www.pmda.go.jp/files/000277965.pdf",
+      "publisher": "PMDA",
+      "publishedAt": null,
+      "dataAsOf": "2025-09-19",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "SamChunDang aflibercept 후속3 바이알·키트 2025-09-19 승인",
+      "caveat": "일본 허가와 출시일은 별도",
+      "access": "PMDA 공식 PDF 검색 색인 확인"
+    },
+    {
+      "id": "G13",
+      "title": "Daiichi Sankyo Espha exclusive agreement with SCD",
+      "url": "https://www.daiichisankyo-ep.co.jp/news/post-67.html",
+      "publisher": "Daiichi Sankyo Espha",
+      "publishedAt": "2026-11-02",
+      "dataAsOf": "2026-11-02",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "일본 독점 판매·공급계약. SCD 승인 보유, DSE 지정 외국제조 의약품 제조판매업자",
+      "caveat": "계약금·배분율·기간 미공개; 계약 발표 당시 출시는 준비 단계",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G14",
+      "title": "Japan planned February 2027 launch notice",
+      "url": "https://med.daiichisankyo-ep.co.jp/information/files/2300/EPAFL1N00100-1.pdf",
+      "publisher": "Daiichi Sankyo Espha",
+      "publishedAt": "2026-12",
+      "dataAsOf": "2026-12",
+      "checkedAt": "2026-12-09",
+      "tier": "partner_primary",
+      "scope": "일본 SCD411 약가등재일 2026-11-13, 출시 2027년 2월 예정. 문서 표기 작성월은 2026년 12월.",
+      "caveat": "2027-02는 파트너 제시 계획이며 확정 실적이 아님. 금액은 이 문서에 없음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G15",
+      "title": "FDA complete response — SCD411 BLA761494",
+      "url": "https://download.open.fda.gov/crl/CRL_BLA761494_20260818.pdf",
+      "publisher": "U.S. Food and Drug Administration",
+      "publishedAt": "2026-08-18",
+      "dataAsOf": "2026-08-18",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "제조시설 실사 지적사항·라벨링 등의 보완을 요구한 CRL; 현재 제출 형태 승인 불가",
+      "caveat": "CRL은 임상 실패 선언과 다르며 이후 재제출·최종 승인 여부는 이 문서로 확인 불가",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G16",
+      "title": "Regeneron Q3 2026 Form 10-Q — SCD settlement",
+      "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm",
+      "publisher": "Regeneron / U.S. SEC",
+      "publishedAt": "2026-10-30",
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "counterparty_filing",
+      "scope": "2026-08-12 유럽·한국·일부 아시아태평양 SCD aflibercept 2 mg 분쟁 합의",
+      "caveat": "합의 조건·경제적 대가·각국 판매 개시일은 공개되지 않음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G17",
+      "title": "Regeneron Q3 2026 financial results",
+      "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/exhibit991q32026.htm",
+      "publisher": "Regeneron / U.S. SEC",
+      "publishedAt": "2026-10-30",
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "competitor_primary",
+      "scope": "Q3 미국 Eylea 2 mg 4.00억 달러, Eylea HD 6.99억 달러 순매출",
+      "caveat": "오리지널 미국 분기 매출이며 SCD 목표시장 전체나 연간 매출과 같지 않음",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G18",
+      "title": "Sandoz announces U.S. Enzeevu launch",
+      "url": "https://www.sandoz.com/sandoz-launches-enzeevu-us-and-announces-key-private-label-agreement-expanding-treatment-choice/",
+      "publisher": "Sandoz",
+      "publishedAt": "2026-11-16",
+      "dataAsOf": "2026-11-16",
+      "checkedAt": "2026-12-09",
+      "tier": "competitor_primary",
+      "scope": "미국 aflibercept 2 mg Enzeevu PFS 출시",
+      "caveat": "경쟁사의 출시 발표. 개별 제품 실판매액 미포함",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G19",
+      "title": "Biocon announces U.S. Yesafili launch",
+      "url": "https://www.bioconbiologicsus.com/news/press-releases/biocon-announces-u-s-commercial-launch-of-yesafili-a-biosimilar-to-regenerons-eylea-2-mg/",
+      "publisher": "Biocon",
+      "publishedAt": "2026-08-03",
+      "dataAsOf": "2026-08-03",
+      "checkedAt": "2026-12-09",
+      "tier": "competitor_primary",
+      "scope": "미국 Yesafili 상업 출시; 바이알 interchangeable, PFS provisional interchangeability 주석",
+      "caveat": "FDA 허가 시점과 출시 시점은 서로 다름",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G20",
+      "title": "SCD411 Korea approval disclosure",
+      "url": "https://kind.krx.co.kr/external/2025/09/22/000445/20250718000786/72050.htm",
+      "publisher": "삼천당제약 / KRX KIND",
+      "publishedAt": "2025-09-22",
+      "dataAsOf": "2025-09-22",
+      "checkedAt": "2026-12-09",
+      "tier": "company_filing",
+      "scope": "비젠프리 바이알·PFS 한국 허가. 2023-11-30 신청",
+      "caveat": "회사 공시. 식약처 바이오시밀러 목록과 교차확인",
+      "access": "원문 열람"
+    },
+    {
+      "id": "G21",
+      "title": "MFDS authorised biosimilars list",
+      "url": "https://mfds.go.kr/eng/wpge/m_37/de011024l001.do",
+      "publisher": "Ministry of Food and Drug Safety",
+      "publishedAt": null,
+      "dataAsOf": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "Vgenfli / SamChunDang Pharm / Eylea (aflibercept) 항목",
+      "caveat": "목록은 제품별 매출이나 가격을 제공하지 않음",
+      "access": "공식 검색 색인 확인"
+    },
+    {
+      "id": "G22",
+      "title": "HPRA Ireland Vgenfli authorisation",
+      "url": "https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/44542",
+      "publisher": "Health Products Regulatory Authority",
+      "publishedAt": null,
+      "dataAsOf": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "아일랜드 허가 2025-08-14; Marketing availability: Unknown",
+      "caveat": "Unknown은 미출시 판정이 아니라 해당 DB에서 유통 여부를 알 수 없다는 뜻",
+      "access": "공식 검색 색인 확인"
+    },
+    {
+      "id": "G23",
+      "title": "PMDA current SCD vial product record",
+      "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/1319411A1022_1?user=1",
+      "publisher": "PMDA",
+      "publishedAt": "2026-12-01",
+      "dataAsOf": "2026-12-01",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "SCD 외국특례 승인자, DSE 지정 제조판매업자, Daiichi Sankyo 판매제휴",
+      "caveat": "허가문서 업데이트는 출시 완료가 아님",
+      "access": "공식 검색 색인 확인"
+    },
+    {
+      "id": "G24",
+      "title": "SCD Q3 2026 report — licensing and supply contracts",
+      "url": "https://kind.krx.co.kr/external/2026/11/13/001615/20261113003459/11013.htm",
+      "publisher": "삼천당제약 / KRX KIND",
+      "publishedAt": "2026-11-13",
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "company_filing",
+      "scope": "미국·중남미·프랑스·중동 계약 및 캐나다/유럽 수출 공시",
+      "caveat": "일부 후속사건은 2026-11-02까지 반영. 회사공시 수출과 현지 최종 판매량은 다른 정보",
+      "access": "공식 KRX 원문 다운로드 텍스트 열람; finance 조사 파일 대조"
+    },
+    {
+      "id": "G25",
+      "title": "일본 SCD aflibercept 바이알·키트 약가 기준 수재",
+      "url": "https://kouseikyoku.mhlw.go.jp/kinki/000508299.pdf",
+      "publisher": "일본 후생노동성",
+      "publishedAt": "2026-11-12",
+      "dataAsOf": "2026-11-13",
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "SCD 바이알 77,531엔/1병, PFS 67,959엔/1筒의 보험 약가",
+      "caveat": "보험 약가이며 실제 공급 순가격·판매량·삼천당 수취액이 아님. 약가표 제조사 표기는 당시 Freyr Life Sciences이며 현재 지정업자와 기준일이 다름.",
+      "access": "정부 공문 PDF 본문 표에서 제품코드 대조"
+    },
+    {
+      "id": "G26",
+      "title": "Ontario AFLIVU PFS Drug Benefit Price",
+      "url": "https://www.formulary.health.gov.on.ca/formulary/detail.xhtml?drugId=02554178",
+      "publisher": "Government of Ontario / Ontario Drug Benefit",
+      "publishedAt": null,
+      "dataAsOf": null,
+      "checkedAt": "2026-12-09",
+      "tier": "independent_primary",
+      "scope": "DIN 02554178, PFS 2mg/0.05mL, 제한적 급여 등재일 2025-08-29, 고시 단가 CAD 850.80 확인",
+      "caveat": "온타리오 공보험 목록의 단가이며 캐나다 전체 가격·비공개 리베이트 후 순가격·삼천당 수취액과 다름. 단가 조회일은 2026-12-09.",
+      "access": "공식 목록 본문 직접 확인"
+    }
+  ],
+  "regions": [
+    {
+      "id": "canada",
+      "region": "캐나다",
+      "product": "AFLIVU / SCD411 2 mg",
+      "partner": "Apotex",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "독점계약",
+          "detail": "Apotex 캐나다 독점 판매·공급 계약",
+          "date": "2023-08-23",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "허가",
+          "detail": "바이알·PFS DIN 확인",
+          "date": "2025-06-26",
+          "sourceIds": [
+            "G01"
+          ]
+        },
+        "pricing": {
+          "state": "confirmed",
+          "label": "온타리오 단가",
+          "detail": "AFLIVU PFS 고시 단가 CAD 850.80. 2025-08-29 급여 등재, 2026-12-09 조회. 현지 전체 순가격·삼천당 공급단가와 다름.",
+          "date": "2025-08-29",
+          "sourceIds": [
+            "G26"
+          ]
+        },
+        "reimbursement": {
+          "state": "confirmed",
+          "label": "주별 급여 확인",
+          "detail": "온타리오 ODB 제한적 급여. 타 주는 별도 확인",
+          "date": "2025-08-29",
+          "sourceIds": [
+            "G04",
+            "G26"
+          ]
+        },
+        "launch": {
+          "state": "confirmed",
+          "label": "Marketed",
+          "detail": "Health Canada 바이알 DB 최초 marketed 날짜",
+          "date": "2025-07-02",
+          "sourceIds": [
+            "G02"
+          ]
+        },
+        "shipment": {
+          "state": "company",
+          "label": "수출 공시",
+          "detail": "2026 Q3 회사 보고서 수출 중 기재",
+          "date": "2026-09-30",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "sales": {
+          "state": "company",
+          "label": "판매활동 확인",
+          "detail": "파트너 실적에 Aflivu 기여 언급. 월별 수량·단독 매출 미공개",
+          "date": "2026-09-30",
+          "sourceIds": [
+            "G05"
+          ]
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "SCD 귀속 미확인",
+          "detail": "Apotex 제품매출을 삼천당 매출로 대입하지 않음",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "허가·유통·온타리오 급여는 확인. 파트너는 판매 기여를 언급하지만 정량적 실판매와 삼천당 귀속 수익은 미확보.",
+      "sourceIds": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G24",
+        "G26"
+      ]
+    },
+    {
+      "id": "eu",
+      "region": "유럽연합",
+      "product": "Vgenfli / SCD411 2 mg",
+      "partner": "Polpharma (허가권자); 판매사는 국가별 상이",
+      "stages": {
+        "contract": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "trial": {
+          "state": "confirmed",
+          "label": "규제 평가 완료",
+          "detail": "EMA가 유사성·임상 근거를 검토",
+          "date": "2025-06-19",
+          "sourceIds": [
+            "G08"
+          ]
+        },
+        "application": {
+          "state": "confirmed",
+          "label": "신청",
+          "detail": "EMA 평가보고서 접수일",
+          "date": "2024-02-09",
+          "sourceIds": [
+            "G08"
+          ]
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "EU 허가",
+          "detail": "EU 중앙 품목허가",
+          "date": "2025-08-14",
+          "sourceIds": [
+            "G07"
+          ]
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "company",
+          "label": "일부 수출 공시",
+          "detail": "회사 Q3 보고서 유럽 5·9·동유럽 8개국 항목 수출 중 기재",
+          "date": "2026-09-30",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "EU 허가를 개별 27개국의 출시·보험·판매 완료로 확장하지 않는다. 프랑스·아일랜드 등 국가별 증거를 별도로 관리.",
+      "sourceIds": [
+        "G07",
+        "G08",
+        "G24"
+      ]
+    },
+    {
+      "id": "france",
+      "region": "프랑스",
+      "product": "Vgenfli 40 mg/mL (투여량 2 mg)",
+      "partner": "Fresenius Kabi France",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "계약 공시",
+          "detail": "프랑스 추가 계약",
+          "date": "2025-11-12",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "EU 허가 적용",
+          "detail": "EU 중앙 품목허가",
+          "date": "2025-08-14",
+          "sourceIds": [
+            "G07"
+          ]
+        },
+        "pricing": {
+          "state": "confirmed",
+          "label": "약가 고시",
+          "detail": "바이알·PFS PFHT €212.05 / PPTTC €248.21",
+          "date": "2026-05-28",
+          "sourceIds": [
+            "G10"
+          ]
+        },
+        "reimbursement": {
+          "state": "confirmed",
+          "label": "보험 등재",
+          "detail": "정해진 적응증·처방 조건 적용",
+          "date": "2026-05-28",
+          "sourceIds": [
+            "G11"
+          ]
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "공식 약가·보험 등재까지 확인. 공시가격을 제조사 순수취액으로 사용하지 않는다.",
+      "sourceIds": [
+        "G07",
+        "G10",
+        "G11",
+        "G24"
+      ]
+    },
+    {
+      "id": "uk",
+      "region": "영국",
+      "product": "Vgenfli PFS / SCD411 2 mg",
+      "partner": "MDBiologics / Polpharma",
+      "stages": {
+        "contract": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "허가 문서",
+          "detail": "SmPC: PL29556/0018, 최초허가 2025-10-14",
+          "date": "2025-10-14",
+          "sourceIds": [
+            "G09"
+          ]
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "현지 제품문서와 판매사 확인. NHS 실제 조달가격·병원 구매·실판매량은 별도 원자료가 필요.",
+      "sourceIds": [
+        "G09"
+      ]
+    },
+    {
+      "id": "ireland",
+      "region": "아일랜드",
+      "product": "Vgenfli 바이알",
+      "partner": "Polpharma (허가권자)",
+      "stages": {
+        "contract": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "허가",
+          "detail": "HPRA 허가목록",
+          "date": "2025-08-14",
+          "sourceIds": [
+            "G22"
+          ]
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "DB: Unknown",
+          "detail": "HPRA marketing availability가 Unknown으로 표시",
+          "date": null,
+          "sourceIds": [
+            "G22"
+          ]
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "공식 DB 자체가 유통 여부 Unknown으로 표기. EU 허가만으로 출시를 표시하지 않음.",
+      "sourceIds": [
+        "G22"
+      ]
+    },
+    {
+      "id": "japan",
+      "region": "일본",
+      "product": "aflibercept BS 40 mg/mL 「SCD」 바이알·키트",
+      "partner": "Daiichi Sankyo Espha (D-MAH)",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "독점계약",
+          "detail": "파트너 공식 발표. SCD가 허가 보유",
+          "date": "2026-11-02",
+          "sourceIds": [
+            "G13"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "허가",
+          "detail": "PMDA 승인목록",
+          "date": "2025-09-19",
+          "sourceIds": [
+            "G12"
+          ]
+        },
+        "pricing": {
+          "state": "confirmed",
+          "label": "약가 등재",
+          "detail": "후생노동성 약가표: 바이알 77,531엔/병, PFS 67,959엔/筒. 공급 순가격과 다름.",
+          "date": "2026-11-13",
+          "sourceIds": [
+            "G25"
+          ]
+        },
+        "reimbursement": {
+          "state": "confirmed",
+          "label": "급여 약가 수재",
+          "detail": "SCD 제품코드 1319411A1022·1319411G1025 약가 기준 수재 확인. 실제 보험청구량 미확보.",
+          "date": "2026-11-13",
+          "sourceIds": [
+            "G25"
+          ]
+        },
+        "launch": {
+          "state": "planned",
+          "label": "2027년 2월 예정",
+          "detail": "파트너 일정; 실제 출시·출하 미확인",
+          "date": "2027-02",
+          "sourceIds": [
+            "G14"
+          ]
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "허가와 계약을 확보했고 파트너는 2027년 2월 출시를 예고. 현재 판매 완료로 표시하지 않음.",
+      "sourceIds": [
+        "G12",
+        "G13",
+        "G14",
+        "G23",
+        "G25"
+      ]
+    },
+    {
+      "id": "us",
+      "region": "미국",
+      "product": "SCD411 2 mg (BLA 761494)",
+      "partner": "Fresenius Kabi",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "공급·판매계약",
+          "detail": "회사 공시 기준",
+          "date": "2024-12-20",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "confirmed",
+          "label": "BLA 제출",
+          "detail": "FDA CRL에 원신청 날짜가 명시",
+          "date": "2025-08-18",
+          "sourceIds": [
+            "G15"
+          ]
+        },
+        "approval": {
+          "state": "blocked",
+          "label": "CRL · 보완 필요",
+          "detail": "FDA가 현 제출 형태 승인 불가 통지. 후속 재심사/최종 승인 직접 근거 미확보",
+          "date": "2026-08-18",
+          "sourceIds": [
+            "G15"
+          ]
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "최종 승인·출시 미확인",
+          "detail": "CRL을 승인 또는 상업화 완료로 표시하지 않음",
+          "date": null,
+          "sourceIds": [
+            "G15"
+          ]
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "제조시설 실사·라벨링 등 보완을 요구한 FDA CRL이 핵심. 임상 실패와 동일시하지 않되 허가 완료로도 해석하지 않는다.",
+      "sourceIds": [
+        "G15",
+        "G24"
+      ]
+    },
+    {
+      "id": "korea",
+      "region": "한국",
+      "product": "비젠프리 (Vgenfli) 바이알·PFS",
+      "partner": "삼천당제약",
+      "stages": {
+        "contract": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "company",
+          "label": "신청",
+          "detail": "회사 공시",
+          "date": "2023-11-30",
+          "sourceIds": [
+            "G20"
+          ]
+        },
+        "approval": {
+          "state": "confirmed",
+          "label": "허가",
+          "detail": "회사 허가 공시 + 식약처 바이오시밀러 목록",
+          "date": "2025-09-22",
+          "sourceIds": [
+            "G20",
+            "G21"
+          ]
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "한국 품목허가 확인. 국내 급여·판매 정량자료는 HIRA 원자료와 재무 담당 조사 결과를 추가 대조해야 한다.",
+      "sourceIds": [
+        "G20",
+        "G21"
+      ]
+    },
+    {
+      "id": "latin",
+      "region": "중남미 6개국",
+      "product": "SCD411 2 mg·8 mg 계약 범위",
+      "partner": "Fresenius Kabi",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "공급·판매계약",
+          "detail": "브라질·멕시코·파라과이·아르헨티나·칠레·콜롬비아; 회사 공시 기준",
+          "date": "2024-12-20",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "approval": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "계약 지역이다. 각국의 품목허가·보험·출시·판매는 개별 원문을 추가 확보해야 한다. 상표 등록은 품목허가와 별개.",
+      "sourceIds": [
+        "G24"
+      ]
+    },
+    {
+      "id": "middleeast",
+      "region": "중동 6개국",
+      "product": "SCD411",
+      "partner": "Apotex",
+      "stages": {
+        "contract": {
+          "state": "company",
+          "label": "계약 확대",
+          "detail": "사우디아라비아 외 5개국; 제품명·배분율 등 비공개",
+          "date": "2026-02-19",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "trial": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "application": {
+          "state": "company",
+          "label": "사우디 심사 중",
+          "detail": "회사 Q3 보고서. SFDA 승인 직접 근거 미확보",
+          "date": "2026-09-30",
+          "sourceIds": [
+            "G24"
+          ]
+        },
+        "approval": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "pricing": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "reimbursement": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "launch": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "shipment": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "sales": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        },
+        "revenue": {
+          "state": "unknown",
+          "label": "미확인",
+          "detail": "이 조사에서 해당 단계의 직접 근거를 확보하지 못함",
+          "date": null,
+          "sourceIds": []
+        }
+      },
+      "summary": "지역 계약 및 사우디 심사 진행은 회사공시로 확인. 최종 허가·급여·출하·판매는 미확인.",
+      "sourceIds": [
+        "G24"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "company": "Regeneron / Bayer",
+      "product": "Eylea 2 mg",
+      "market": "미국",
+      "stage": "판매",
+      "metric": "2026 Q3 미국 순매출",
+      "value": 400,
+      "unit": "USD million",
+      "comparison": 681,
+      "comparisonPeriod": "2025 Q3",
+      "changePct": -41,
+      "asOf": "2026-09-30",
+      "meaning": "2 mg 오리지널 매출 감소. 고정된 과거 시장규모에 점유율만 곱하면 과대평가할 수 있음.",
+      "sourceIds": [
+        "G17"
+      ]
+    },
+    {
+      "company": "Regeneron / Bayer",
+      "product": "Eylea HD 8 mg",
+      "market": "미국",
+      "stage": "판매",
+      "metric": "2026 Q3 미국 순매출",
+      "value": 699,
+      "unit": "USD million",
+      "comparison": 431,
+      "comparisonPeriod": "2025 Q3",
+      "changePct": 62,
+      "asOf": "2026-09-30",
+      "meaning": "고용량 제품으로 수요가 이동하는 경쟁환경. 2 mg 시밀러가 8 mg 시장을 자동으로 대체하지 않음.",
+      "sourceIds": [
+        "G17"
+      ]
+    },
+    {
+      "company": "Biocon",
+      "product": "Yesafili (aflibercept-jbvf)",
+      "market": "미국",
+      "stage": "상업 출시",
+      "date": "2026-08-03",
+      "metric": "제품별 판매량 미확보",
+      "meaning": "이미 출시된 동성분 경쟁품. 바이알 interchangeability와 PFS의 잠정 상태는 구분.",
+      "sourceIds": [
+        "G19"
+      ]
+    },
+    {
+      "company": "Sandoz",
+      "product": "Enzeevu (aflibercept-abzv)",
+      "market": "미국",
+      "stage": "상업 출시",
+      "date": "2026-11-16",
+      "metric": "제품별 판매량 미확보",
+      "meaning": "PFS 경쟁품의 출시로 가격·접근성·채널 경쟁이 강화될 수 있음.",
+      "sourceIds": [
+        "G18"
+      ]
+    }
+  ],
+  "prices": [
+    {
+      "region": "프랑스",
+      "product": "Vgenfli 바이알 / PFS",
+      "currency": "EUR",
+      "exFactoryExTax": 212.05,
+      "retailWithTax": 248.21,
+      "effectiveFrom": "2026-06-01",
+      "sourcePublishedAt": "2026-05-28",
+      "status": "official_list",
+      "sourceIds": [
+        "G10"
+      ],
+      "note": "고시상 발표 후 네 번째 날 효력. 계약 순가격·삼천당 수취단가 아님. 최신 개정 여부 별도 확인 필요."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12",
+      "title": "일본 파트너가 2027년 2월 출시 계획 공지",
+      "kind": "partner_plan",
+      "sourceIds": [
+        "G14"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Apotex가 AFLIVU의 캐나다 시밀러 매출 1위 주장",
+      "kind": "partner_claim",
+      "sourceIds": [
+        "G06"
+      ],
+      "note": "IQVIA MAT 2026-06 기준, 정량값은 공개되지 않음"
+    },
+    {
+      "date": "2026-12",
+      "title": "일본 약가 기준 수재 (파트너 확인)",
+      "kind": "partner_fact",
+      "sourceIds": [
+        "G14"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "title": "DSE와 일본 독점 판매·공급계약 발표",
+      "kind": "partner_fact",
+      "sourceIds": [
+        "G13"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "title": "FDA SCD411 CRL 발행",
+      "kind": "regulatory_fact",
+      "sourceIds": [
+        "G15"
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "title": "Regeneron/Bayer와 유럽·한국·일부 아태 분쟁 합의",
+      "kind": "counterparty_filing",
+      "sourceIds": [
+        "G16"
+      ],
+      "note": "상대방 공시상 체결일. 일부 보도 발표일 8월 18일과 구분"
+    },
+    {
+      "date": "2026-05-28",
+      "title": "프랑스 Vgenfli 약가·보험등재 고시",
+      "kind": "government_fact",
+      "sourceIds": [
+        "G10",
+        "G11"
+      ]
+    },
+    {
+      "date": "2025-10-14",
+      "title": "영국 Vgenfli PFS 첫 품목허가",
+      "kind": "product_document",
+      "sourceIds": [
+        "G09"
+      ]
+    },
+    {
+      "date": "2025-09-19",
+      "title": "일본 SCD 바이알·키트 품목허가",
+      "kind": "regulatory_fact",
+      "sourceIds": [
+        "G12"
+      ]
+    },
+    {
+      "date": "2025-08-14",
+      "title": "EU Vgenfli 품목허가",
+      "kind": "regulatory_fact",
+      "sourceIds": [
+        "G07"
+      ]
+    },
+    {
+      "date": "2025-07-02",
+      "title": "캐나다 AFLIVU Marketed 상태",
+      "kind": "regulatory_database",
+      "sourceIds": [
+        "G02"
+      ]
+    },
+    {
+      "date": "2025-06-26",
+      "title": "캐나다 AFLIVU 품목허가",
+      "kind": "regulatory_fact",
+      "sourceIds": [
+        "G01"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "title": "미국 CRL을 핵심 위험으로 노출",
+      "detail": "제조·허가 위험과 후속 일정 불확실성을 상단에 표시해야 한다. CRL 이후 최종 승인 원문은 이 조사에서 확보하지 못했다.",
+      "sourceIds": [
+        "G15"
+      ]
+    },
+    {
+      "title": "캐나다 상업화와 정량 데이터는 분리",
+      "detail": "규제 DB Marketed 및 파트너 실적의 제품 기여를 확인했다. 실제 월별 판매량·순가격·삼천당 귀속 로열티는 공개값을 확보하지 못했다.",
+      "sourceIds": [
+        "G02",
+        "G05",
+        "G06"
+      ]
+    },
+    {
+      "title": "일본은 출시 예정 단계",
+      "detail": "2027-02 계획을 실제 출시로 올려 표시하지 않는다. 약가등재일은 파트너 자료로 확인했다.",
+      "sourceIds": [
+        "G14"
+      ]
+    },
+    {
+      "title": "시장규모를 2 mg와 8 mg로 분리",
+      "detail": "미국 오리지널 2 mg 매출 감소와 8 mg 증가를 별도 표시해야 한다. 순매출에 이미 가격·물량·제품구성 변화가 포함된다.",
+      "sourceIds": [
+        "G17"
+      ]
+    },
+    {
+      "title": "특허 합의의 범위 준수",
+      "detail": "Regeneron 10-Q가 확인한 범위는 유럽·한국·일부 아태의 2 mg 제품이다. 전 세계 모든 제품의 자유실시권으로 확장할 수 없다.",
+      "sourceIds": [
+        "G16"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "item": "월별 국가별 SCD411 실제 판매 수량",
+      "reason": "공개 1차 원자료 미확보",
+      "nextSource": "보험 청구·병원 조달·현지 유통 데이터의 제품코드와 단위 대조"
+    },
+    {
+      "item": "국가별 순공급단가 및 SCD 귀속 수익",
+      "reason": "공개 고시가격과 비공개 상업계약의 순수취액은 다름",
+      "nextSource": "DART 제품별 매출·파트너 수익배분 조건·매출채권 회수"
+    },
+    {
+      "item": "미국 CRL 이후 재제출 접수·최종 승인",
+      "reason": "이 조사에서 후속 FDA 직접 근거 미확보",
+      "nextSource": "FDA Purple Book / Drugs@FDA / 후속 공식 서신"
+    },
+    {
+      "item": "스위스·중동·중남미 개별 승인/출시",
+      "reason": "상표·계약·회사 발표에서 최종 상업화로 비약하지 않음",
+      "nextSource": "Swissmedic / SFDA / ANVISA 등 제품 등록부"
+    },
+    {
+      "item": "영국·프랑스 월별 구매/판매 시계열",
+      "reason": "제품별 원자료 추출·코드 대조를 완료하지 못함",
+      "nextSource": "NHS SCMD / 프랑스 Open Medic 또는 MedicAM"
+    }
+  ],
+  "reconciliationNotes": [
+    {
+      "topic": "캐나다 상업화 날짜",
+      "companyRecord": "Q3 재무주석은 2025-06 판매 시작을 수익인식 기준으로 기술",
+      "externalRecord": "Health Canada 바이알 DPD 최초 Marketed 날짜는 2025-07-02",
+      "resolution": "회사의 수출/회계 인식 기준과 현지 유통 DB 날짜를 병기한다. 하나를 오류로 단정하거나 같은 날짜로 합치지 않는다.",
+      "sourceIds": [
+        "G02",
+        "G24"
+      ]
+    },
+    {
+      "topic": "유럽 첫 판매와 수출 날짜",
+      "companyRecord": "Q3 주석은 유럽 5개국 판매 시작 2025-11, 사업 계약표는 수출 중(2025-12) 기재",
+      "externalRecord": "국가별 첫 공급·병원 구매의 직접 일자는 미확보",
+      "resolution": "판매 개시·수출·실제 투여를 별도 이벤트로 유지하고 일치한다고 가정하지 않는다.",
+      "sourceIds": [
+        "G24"
+      ]
+    },
+    {
+      "topic": "미국 CRL 이후 상태",
+      "companyRecord": "Q3 보고서에는 주요국 품목허가 진행으로 요약",
+      "externalRecord": "FDA 2026-08-18 CRL 원문 존재",
+      "resolution": "일반적인 심사중 표기보다 FDA 보완 요청 원문을 상세 상태로 우선 노출한다. 이후 승인 원문이 확보되면 이력을 유지하며 갱신.",
+      "sourceIds": [
+        "G15",
+        "G24"
+      ]
+    }
+  ],
+  "identityWarnings": [
+    "캐나다 AFLIVU(Apotex/SCD411)와 한국 Afilivu(삼성바이오에피스/삼일제약)를 혼동하지 않는다.",
+    "호주 Aflivu/Ahzantive라는 이름을 캐나다 AFLIVU와 자동 연결하지 않는다. 개발사·제조사·등록번호를 대조해야 한다.",
+    "40 mg/mL는 농도이다. 바이알 11.12 mg 또는 PFS 6.6 mg 충전량과 실제 1회 투여량 2 mg을 구분한다.",
+    "EU 허가권자 Polpharma를 모든 국가의 독점 판매 파트너로 단정하지 않는다.",
+    "Daiichi Sankyo Espha는 2026-11-02 파트너 공지상 Qol Holdings 그룹. 명칭만으로 당시 다이이찌산쿄 완전자회사로 설명하지 않는다."
+  ],
+  "referencePrices": [
+    {
+      "region": "프랑스",
+      "product": "Vgenfli 바이알·PFS",
+      "amount": 212.05,
+      "currency": "EUR",
+      "unit": "공시 제품 1단위",
+      "basis": "PFHT · 공장가격, 세금 제외",
+      "dateLabel": "고시 2026.05.28 / 효력 2026.06.01",
+      "note": "리베이트 후 순가격·삼천당 수취단가가 아닙니다.",
+      "sourceIds": [
+        "G10"
+      ]
+    },
+    {
+      "region": "프랑스",
+      "product": "Vgenfli 바이알·PFS",
+      "amount": 248.21,
+      "currency": "EUR",
+      "unit": "공시 제품 1단위",
+      "basis": "PPTTC · 소매가격, 세금 포함",
+      "dateLabel": "고시 2026.05.28 / 효력 2026.06.01",
+      "note": "동일 제품의 가격 기준 차이이며 두 금액을 합산하지 않습니다.",
+      "sourceIds": [
+        "G10"
+      ]
+    },
+    {
+      "region": "일본",
+      "product": "SCD 바이알 · 1319411A1022",
+      "amount": 77531,
+      "currency": "JPY",
+      "unit": "2mg/0.05mL 1병",
+      "basis": "보험 약가",
+      "dateLabel": "고시 2026.11.12 / 적용 2026.11.13",
+      "note": "판매량·공급 순가격이 아닙니다. 2027년 2월 출시는 별도 계획입니다.",
+      "sourceIds": [
+        "G25",
+        "G14"
+      ]
+    },
+    {
+      "region": "일본",
+      "product": "SCD PFS · 1319411G1025",
+      "amount": 67959,
+      "currency": "JPY",
+      "unit": "2mg/0.05mL 1筒",
+      "basis": "보험 약가",
+      "dateLabel": "고시 2026.11.12 / 적용 2026.11.13",
+      "note": "바이알과 다른 제형·가격입니다. 용기 총충전량 기준으로 환산하지 않습니다.",
+      "sourceIds": [
+        "G25"
+      ]
+    },
+    {
+      "region": "캐나다 · 온타리오",
+      "product": "AFLIVU PFS · DIN 02554178",
+      "amount": 850.8,
+      "currency": "CAD",
+      "unit": "2mg/0.05mL PFS 1단위",
+      "basis": "ODB Drug Benefit Price",
+      "dateLabel": "등재 2025.08.29 / 단가 조회 2026.12.09",
+      "note": "온타리오 제한적 급여 기준. 캐나다 전체 순가격·삼천당 수취액이 아닙니다.",
+      "sourceIds": [
+        "G26"
+      ]
+    }
+  ]
+}

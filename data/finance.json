@@ -1,0 +1,695 @@
+{
+  "asOf": "2026-12-09",
+  "currency": "KRW",
+  "displayUnit": "억원",
+  "displayScale": 100000000,
+  "sources": [
+    {
+      "id": "F1",
+      "title": "2025 사업보고서 · 2026-06-02 정정본",
+      "url": "https://kind.krx.co.kr/external/2026/06/02/000919/20260602002009/11011.htm",
+      "publisher": "삼천당제약 / 한국거래소 KIND",
+      "publishedAt": "2026-06-02",
+      "dataAsOf": "2025-12-31",
+      "checkedAt": "2026-12-09",
+      "tier": "company-filing",
+      "scope": "2023~2025 연결 재무 및 계약 기준선",
+      "caveat": "2023 수치는 이 문서 기준. 2024~2025 수치는 2026 3분기 비교표와 대조.",
+      "webRef": "turn724768813view0"
+    },
+    {
+      "id": "F2",
+      "title": "2026 3분기보고서 · 공식 전체 본문",
+      "url": "https://kind.krx.co.kr/external/2026/11/13/001615/20261113003459/11013.htm",
+      "publisher": "삼천당제약 / 한국거래소 KIND",
+      "publishedAt": "2026-11-13",
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "company-filing",
+      "scope": "연결·별도 재무, 주식수, 계약, 11월2일 후속사건",
+      "caveat": "손익·현금흐름은 9개월 누적, 3개월 수치는 별도 표시. 회사의 공시이며 파트너·정부의 독립 검증과 구분.",
+      "access": "KIND 본문 직접 GET 성공; 검색 도구 본문 열기는 오류",
+      "mirrorUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001330"
+    },
+    {
+      "id": "F3",
+      "title": "삼천당제약 회사 개요",
+      "url": "https://kind.krx.co.kr/corpdetail/totalinfo.do?isurCd=00025&kisComCd=351741&method=searchTotalInfo&repIsuCd=KR7000250001",
+      "publisher": "한국거래소 KIND",
+      "publishedAt": null,
+      "dataAsOf": null,
+      "checkedAt": "2026-12-09",
+      "tier": "exchange",
+      "scope": "법인·종목코드·설립·상장 개요",
+      "caveat": "변동 항목은 최신 보고서와 대조",
+      "webRef": "turn462918665search5"
+    },
+    {
+      "id": "F4",
+      "title": "삼천당제약 공식 IR FAQ 및 실적 안내",
+      "url": "https://t.me/s/SCD_Investors?before=48",
+      "publisher": "삼천당제약 공식 IR 채널",
+      "publishedAt": null,
+      "dataAsOf": "2026-09-30",
+      "checkedAt": "2026-12-09",
+      "tier": "company",
+      "scope": "매출·선적과 수익 인식의 차이, 별도 실적 설명",
+      "caveat": "회사 채널 자체 표시 기준. 핵심 재무는 F2 공시를 우선.",
+      "webRef": "turn112936608view0"
+    },
+    {
+      "id": "F5",
+      "title": "2026 1분기보고서 정정본 · 연결 손익",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261008000520&dcmNo=11608247&eleId=23&offset=459335&length=38806&dtd=dart4.xsd",
+      "mirrorUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000520",
+      "publisher": "삼천당제약 / 금융감독원 DART",
+      "publishedAt": "2026-10-08",
+      "dataAsOf": "2026-03-31",
+      "checkedAt": "2026-12-09",
+      "tier": "company-filing",
+      "scope": "2025·2026 분기 단독 비교 손익",
+      "caveat": "정정본 기준. 주당순이익은 연결 전체 순이익과 구분.",
+      "access": "DART 원문 직접 GET 확인"
+    },
+    {
+      "id": "F6",
+      "title": "2026 반기보고서 정정본 · 연결 손익",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261008000530&dcmNo=11608286&eleId=23&offset=510291&length=37013&dtd=dart4.xsd",
+      "mirrorUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000530",
+      "publisher": "삼천당제약 / 금융감독원 DART",
+      "publishedAt": "2026-10-08",
+      "dataAsOf": "2026-06-30",
+      "checkedAt": "2026-12-09",
+      "tier": "company-filing",
+      "scope": "2025·2026 분기 단독 비교 손익",
+      "caveat": "정정본 기준. 주당순이익은 연결 전체 순이익과 구분.",
+      "access": "DART 원문 직접 GET 확인"
+    }
+  ],
+  "financials": [
+    {
+      "period": "2023 FY",
+      "periodEnd": "2023-12-31",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 192668515628,
+      "operatingProfit": 9559814333,
+      "netProfit": -4187753548,
+      "parentNetProfit": -10382721091,
+      "sourceIds": [
+        "F1"
+      ],
+      "operatingCashFlow": 23428068368,
+      "assets": 408021822012,
+      "liabilities": 109561750075,
+      "equity": 298460071937,
+      "rdTotal": 21991873000,
+      "rdCapitalized": 16925886000,
+      "periodMonths": 12
+    },
+    {
+      "period": "2024 FY",
+      "periodEnd": "2024-12-31",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 210923804522,
+      "operatingProfit": 2641971274,
+      "netProfit": -5078046827,
+      "parentNetProfit": -10916104966,
+      "sourceIds": [
+        "F1",
+        "F2"
+      ],
+      "operatingCashFlow": 21770705374,
+      "cash": 105584563000,
+      "assets": 519772210839,
+      "liabilities": 170368051944,
+      "equity": 349404158895,
+      "rdTotal": 20871957000,
+      "rdCapitalized": 13003270000,
+      "periodMonths": 12,
+      "cashPrecision": "千원 공시 반올림"
+    },
+    {
+      "period": "2025 FY",
+      "periodEnd": "2025-12-31",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 231805277738,
+      "operatingProfit": 8466512950,
+      "netProfit": 12029846621,
+      "parentNetProfit": 5261822741,
+      "sourceIds": [
+        "F1",
+        "F2"
+      ],
+      "operatingCashFlow": 9793496690,
+      "cash": 95943976392,
+      "assets": 561231384431,
+      "liabilities": 197638158783,
+      "equity": 363593225648,
+      "rdTotal": 15608676000,
+      "rdCapitalized": 7039252000,
+      "periodMonths": 12
+    },
+    {
+      "period": "2025 9M",
+      "periodEnd": "2025-09-30",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 165542583841,
+      "operatingProfit": 3041714692,
+      "netProfit": 4121832257,
+      "parentNetProfit": -285015732,
+      "sourceIds": [
+        "F2"
+      ],
+      "operatingCashFlow": 168495464,
+      "investingCashFlow": -26350085669,
+      "financingCashFlow": 24054071254,
+      "periodMonths": 9
+    },
+    {
+      "period": "2026 9M",
+      "periodEnd": "2026-09-30",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 204769475441,
+      "operatingProfit": 12437231589,
+      "netProfit": 11731863446,
+      "parentNetProfit": 7854746139,
+      "sourceIds": [
+        "F2"
+      ],
+      "operatingCashFlow": 3623351391,
+      "investingCashFlow": -62569931836,
+      "financingCashFlow": 20147690897,
+      "cash": 55469384533,
+      "assets": 574394766175,
+      "liabilities": 175635381978,
+      "equity": 398759384197,
+      "nonControllingInterest": 98772223427,
+      "borrowings": 57464818617,
+      "leaseLiabilities": 3463102824,
+      "rdTotal": 33742590000,
+      "rdExpensed": 6979567000,
+      "rdCapitalized": 26748156000,
+      "ppePurchases": 24922863267,
+      "intangiblePurchases": 29552070818,
+      "periodMonths": 9,
+      "rdGovernmentGrantAdjustment": 14867000
+    },
+    {
+      "period": "2025 Q3",
+      "periodEnd": "2025-09-30",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 58024413361,
+      "operatingProfit": 3433627849,
+      "netProfit": 4461354221,
+      "parentNetProfit": 2572814496,
+      "sourceIds": [
+        "F2"
+      ],
+      "periodMonths": 3
+    },
+    {
+      "period": "2026 Q3",
+      "periodEnd": "2026-09-30",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 69157000725,
+      "operatingProfit": 3548958091,
+      "netProfit": -1373381313,
+      "parentNetProfit": -1807716822,
+      "sourceIds": [
+        "F2"
+      ],
+      "periodMonths": 3
+    },
+    {
+      "period": "2026 H1",
+      "periodEnd": "2026-06-30",
+      "scope": "consolidated",
+      "unit": "KRW",
+      "revenue": 135612474716,
+      "operatingProfit": 8888273498,
+      "netProfit": 13105244759,
+      "parentNetProfit": 9662462961,
+      "sourceIds": [
+        "F6"
+      ],
+      "periodMonths": 6,
+      "crossCheck": "2026 9M − 2026 Q3 대조 일치"
+    },
+    {
+      "period": "2026 9M",
+      "periodEnd": "2026-09-30",
+      "scope": "separate",
+      "unit": "KRW",
+      "revenue": 145770976759,
+      "operatingProfit": 6555410735,
+      "netProfit": 4945944456,
+      "parentNetProfit": null,
+      "sourceIds": [
+        "F2"
+      ],
+      "operatingCashFlow": -9879746294,
+      "cash": 47136262000,
+      "assets": 418351380754,
+      "liabilities": 163976167915,
+      "equity": 254375212839,
+      "rdTotal": 32472218000,
+      "rdExpensed": 5709195000,
+      "rdCapitalized": 26748156000,
+      "periodMonths": 9,
+      "cashPrecision": "천원 공시 반올림",
+      "rdGovernmentGrantAdjustment": 14867000
+    },
+    {
+      "period": "2025 Q1",
+      "periodEnd": "2025-03-31",
+      "scope": "consolidated",
+      "periodMonths": 3,
+      "unit": "KRW",
+      "revenue": 50617981535,
+      "operatingProfit": 687680603,
+      "netProfit": 1275086568,
+      "parentNetProfit": 478231629,
+      "sourceIds": [
+        "F5"
+      ]
+    },
+    {
+      "period": "2025 Q2",
+      "periodEnd": "2025-06-30",
+      "scope": "consolidated",
+      "periodMonths": 3,
+      "unit": "KRW",
+      "revenue": 56900188945,
+      "operatingProfit": -1079593760,
+      "netProfit": -1614608532,
+      "parentNetProfit": -3336061857,
+      "sourceIds": [
+        "F6"
+      ]
+    },
+    {
+      "period": "2025 Q4",
+      "periodEnd": "2025-12-31",
+      "scope": "consolidated",
+      "periodMonths": 3,
+      "unit": "KRW",
+      "revenue": 66262693897,
+      "operatingProfit": 5424798258,
+      "netProfit": 7908014364,
+      "parentNetProfit": 5546838473,
+      "sourceIds": [
+        "F1",
+        "F2"
+      ],
+      "derived": true,
+      "derivation": "2025 FY − 2025 9M"
+    },
+    {
+      "period": "2026 Q1",
+      "periodEnd": "2026-03-31",
+      "scope": "consolidated",
+      "periodMonths": 3,
+      "unit": "KRW",
+      "revenue": 64867622979,
+      "operatingProfit": 5448897943,
+      "netProfit": 6905819528,
+      "parentNetProfit": 5448481854,
+      "sourceIds": [
+        "F5"
+      ]
+    },
+    {
+      "period": "2026 Q2",
+      "periodEnd": "2026-06-30",
+      "scope": "consolidated",
+      "periodMonths": 3,
+      "unit": "KRW",
+      "revenue": 70744851737,
+      "operatingProfit": 3439375555,
+      "netProfit": 6199425231,
+      "parentNetProfit": 4213981107,
+      "sourceIds": [
+        "F6"
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "id": "FC-CA",
+      "product": "SCD411",
+      "region": "캐나다",
+      "partner": "Apotex",
+      "signedAt": "2023-08-23",
+      "total": 15000000,
+      "currency": "USD",
+      "received": 13000000,
+      "revenueBasis": "순이익 분배",
+      "rate": "PFS 보험 등재 순서·시점에 따라 50% / 35% / 25%",
+      "term": "첫 판매 후 10년, 이후 2년 자동갱신",
+      "risk": "총 계약금은 누적 판매 매출이 아님; 수령금은 선수수익 처리. 최종 적용 분배율 독립 미확인.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-EU5",
+      "product": "SCD411",
+      "region": "유럽 5개국",
+      "partner": "비공개",
+      "signedAt": "2023-11-19",
+      "total": 20000000,
+      "currency": "EUR",
+      "received": 8000000,
+      "revenueBasis": "이익 분배",
+      "rate": "50%",
+      "term": "첫 판매 후 10년, 이후 2년 자동갱신",
+      "risk": "제조원가·유통비 차감 기준 및 실제 정산액 미공개.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-EU9",
+      "product": "SCD411",
+      "region": "유럽 9개국",
+      "partner": "비공개",
+      "signedAt": "2024-03-22",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "총매출(Gross Sales) 기준 수령",
+      "rate": "55%",
+      "term": "첫 판매 후 10년, 이후 5년 자동갱신",
+      "risk": "순이익률 55%로 해석하면 안 됨. 공급매출과 중복 가산 금지.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-FK",
+      "product": "SCD411 2mg·8mg",
+      "region": "미국·중남미 6개국·프랑스",
+      "partner": "Fresenius Kabi",
+      "signedAt": "2024-12-20",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "Profit Sharing",
+      "rate": "비공개",
+      "term": "첫 판매 후 20년, 이후 2년 자동갱신",
+      "risk": "최종 허가 취득 실패 시 계약금 80% 환불 조건. 8mg 계약이 임상·허가 완료를 뜻하지 않음.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13",
+      "amendedAt": "2025-11-12"
+    },
+    {
+      "id": "FC-EE",
+      "product": "SCD411",
+      "region": "동유럽 8개국",
+      "partner": "비공개",
+      "signedAt": "2025-09-22",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "Profit Sharing",
+      "rate": "비공개",
+      "term": "유럽 허가 승인일부터 10년",
+      "risk": "추가 가능 4개국을 이미 확정된 계약·출시 국가로 합산하지 않음.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-ME",
+      "product": "SCD411",
+      "region": "중동 6개국",
+      "partner": "Apotex",
+      "signedAt": "2026-02-19",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "Profit Sharing",
+      "rate": "비공개",
+      "term": "첫 판매 후 10년, 이후 2년 자동갱신",
+      "risk": "사우디 허가심사 중이라는 회사 공시; 승인·출시 독립 확인과 구분.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-JP-OLD",
+      "product": "SCD411",
+      "region": "일본",
+      "partner": "Senju",
+      "signedAt": "2019-03-26",
+      "total": 42700000,
+      "currency": "USD",
+      "received": 17200000,
+      "revenueBasis": "기존 매출총이익 분배",
+      "rate": "50% (종료 계약)",
+      "term": "2026-11-02 합의 해지",
+      "risk": "기수령액 반환 없음. 잔여 마일스톤 소멸, 독점판매권 회수대가 USD 4,000,000 지급.",
+      "status": "해지",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13",
+      "terminatedAt": "2026-11-02"
+    },
+    {
+      "id": "FC-JP",
+      "product": "SCD411 2mg",
+      "region": "일본",
+      "partner": "Daiichi Sankyo Espha",
+      "signedAt": "2026-11-02",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "Profit Sharing",
+      "rate": "비공개",
+      "term": "출시 후 10년, 이후 2년 자동갱신",
+      "risk": "판매개시 조건 일부 마일스톤. 기존 Senju 수익배분 비율을 새 계약에 적용할 수 없음.",
+      "status": "신규 체결",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-ORAL-JP",
+      "product": "경구 세마글루타이드",
+      "region": "일본",
+      "partner": "Daiichi Sankyo Espha",
+      "signedAt": "2026-01-22",
+      "total": null,
+      "currency": null,
+      "received": null,
+      "revenueBasis": "공동개발·상업화",
+      "rate": "미확정/변경계약 예정",
+      "term": "공개 범위 제한",
+      "risk": "오리지널 일본 허가·약가 결정 후 주요 경제조건 변경계약 예정; BE/PMDA 진행 불가능 시 상대방 해지 가능.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-ORAL-EU",
+      "product": "경구 세마글루타이드",
+      "region": "유럽 11개국",
+      "partner": "비공개",
+      "signedAt": "2026-02-26",
+      "total": 30000000,
+      "currency": "EUR",
+      "received": null,
+      "revenueBasis": "순이익 분배",
+      "rate": "삼천당 60%",
+      "term": "첫 판매 후 10년, 이후 5년 자동갱신",
+      "risk": "마일스톤 수령 세부 비공개. 매출의 60%가 아님.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    },
+    {
+      "id": "FC-ORAL-US",
+      "product": "경구 세마글루타이드",
+      "region": "미국",
+      "partner": "비공개",
+      "signedAt": "2026-03-30",
+      "total": 100000000,
+      "currency": "USD",
+      "received": null,
+      "revenueBasis": "순이익 분배",
+      "rate": "삼천당 90%",
+      "term": "첫 판매 후 10년, 이후 합의 시 2년 갱신",
+      "risk": "90%는 순이익 분배. 상업적·과학적 사업화 불가 시 파트너 90일 전 통보로 해지 가능.",
+      "status": "공시 확인",
+      "sourceIds": [
+        "F2"
+      ],
+      "dataAsOf": "2026-11-13"
+    }
+  ],
+  "capital": [
+    {
+      "id": "F-CAP-20260930",
+      "asOf": "2026-09-30",
+      "issuedShares": 23457472,
+      "treasuryShares": 50006,
+      "outstandingShares": 23407466,
+      "authorizedShares": 100000000,
+      "sourceIds": [
+        "F2"
+      ],
+      "note": "발행주식수와 유통주식수 구분. 9/30 이후 변경은 추가 공시 확인 필요."
+    },
+    {
+      "id": "F-EB4",
+      "type": "교환사채(EB)",
+      "issuedAt": "2025-09-19",
+      "principalKRW": 29541900000,
+      "targetShares": 150000,
+      "exchangedShares": 149994,
+      "asOf": "2026-09-30",
+      "sourceIds": [
+        "F2"
+      ],
+      "note": "자기주식 교환으로 유통 주식이 증가. 신주발행형 CB와 다른 구조. 대상 중 단수주 6주 제외 교환 완료."
+    },
+    {
+      "id": "F-DR-SCOPE",
+      "type": "DR·제3자배정",
+      "status": "삼천당제약의 신규 DR 발행 근거 미확보",
+      "sourceIds": [],
+      "note": "삼천당제약의 신규 DR 발행 근거는 이번 조사에서 확보하지 못함. 발행이 없다고 단정하지 않음."
+    }
+  ],
+  "market": [],
+  "events": [
+    {
+      "id": "FE-1",
+      "date": "2026-10-01",
+      "type": "확정 공시",
+      "title": "아포텍스 계약에 비공개 황반변성 품목 추가",
+      "detail": "제품명·금액·이익공유 비공개. 신규 품목은 기수령 마일스톤 범위 내 해지수수료 가능.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "id": "FE-2",
+      "date": "2026-11-02",
+      "type": "확정 공시",
+      "title": "일본 SCD411 판매 파트너 변경",
+      "detail": "Senju 합의 해지와 Daiichi Sankyo Espha 신규 계약을 각각 기록.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "id": "FE-3",
+      "date": "2026-11-13",
+      "type": "확정 공시",
+      "title": "2026 3분기보고서 제출",
+      "detail": "손익·현금흐름의 누적/단독, 연결/별도 범위를 분리.",
+      "sourceIds": [
+        "F2"
+      ]
+    }
+  ],
+  "analysis": [
+    {
+      "title": "이익과 현금흐름을 함께 확인",
+      "type": "분석",
+      "text": "2026년 9개월 연결 영업이익은 124.37억원이나 영업현금흐름은 36.23억원이다. 유형·무형자산 취득 현금유출 합계는 544.75억원으로 자금 소요가 크다.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "title": "R&D 비용처리와 자산화 구분",
+      "type": "분석",
+      "text": "연결 연구개발 투입액 337.43억원 가운데 개발비 자산화 267.48억원이다. 투입 전액이 당기 영업비용에 반영되는 구조가 아니므로 현금과 개발비 손상 위험을 함께 본다.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "title": "SOTP의 옵투스 중복 계산 방지",
+      "type": "모델 원칙",
+      "text": "연결 기존사업 현금흐름을 평가한 뒤 옵투스 지분가치를 다시 더하면 중복될 수 있다. 연결 기준이면 비지배지분을 조정하고, 별도 기준이면 보유지분 가치를 별도로 더한다.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "title": "계약금 수령과 매출 인식 분리",
+      "type": "회계 해석",
+      "text": "수령금·선수수익·매출·영업현금흐름은 다른 항목이다. 계약 마일스톤 총액을 연매출에 즉시 합산하지 않는다.",
+      "sourceIds": [
+        "F2"
+      ]
+    },
+    {
+      "title": "해자는 아직 사업별로 다름",
+      "type": "분석",
+      "text": "기존 안과 생산·품질관리와 해외 유통계약은 경쟁 기반이다. 장기간 초과이익·고객 전환비용을 입증한 경제적 해자로 단정하려면 반복 매출·마진·경쟁 가격 자료가 필요하다.",
+      "sourceIds": [
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "netCashBridge": {
+    "asOf": "2026-09-30",
+    "scope": "consolidated",
+    "cash": 55469384533,
+    "shortTermBorrowings": 24464818617,
+    "currentLongTermBorrowings": 16000000000,
+    "longTermBorrowings": 17000000000,
+    "borrowings": 57464818617,
+    "netCash": -1995434084,
+    "leaseLiabilities": 3463102824,
+    "sourceIds": [
+      "F2"
+    ],
+    "note": "금융투자자산·리스·비지배지분은 별도 조정. 총부채를 순차입금으로 대체하지 않음."
+  },
+  "gaps": [
+    "2026-09-30 이후 주식수·자본 이벤트는 확인된 공시 추가 필요",
+    "국가·제품별 실제 판매수량과 로열티 정산액은 공개 공시에서 분리 확보하지 못함",
+    "시세는 2026-12-09 종가 기준이며 실시간으로 갱신되지 않음",
+    "공개되지 않은 계약 경제조건과 실제 수익 배분 정산액은 미확인",
+    "재무자료를 실시간 자동 수집하지 않음"
+  ],
+  "validation": [
+    "9M 매출-3Q 매출=상반기 매출 계산 검증",
+    "총자산=부채+자본 검증",
+    "발행주식-자기주식=유통주식 검증",
+    "연결 및 별도 현금흐름 혼합 방지",
+    "순이익/매출총이익/총매출 배분 기준 구분"
+  ]
+}

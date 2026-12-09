@@ -1,0 +1,149 @@
+{
+  "exportDate": "2026-12-09",
+  "originalCommit": "efb7ac0163904d0e1a553abf9b4e472b20d704d3",
+  "originalTrackedFileCount": 21,
+  "originalFilesPreserved": 20,
+  "excludedOriginalPaths": [
+    ".openai/hosting.json"
+  ],
+  "excludedReason": "Platform-specific project binding; not needed for standalone static hosting.",
+  "runtimeChanges": false,
+  "sourceFiles": [
+    {
+      "path": ".gitignore",
+      "bytes": 106,
+      "sha256": "1ec10434ea6f1ec2239d2befe7a9f467240ea343c6b40d11ffac9cbaa067fab4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1543,
+      "sha256": "859031113d5ce62f3fb32caac125367aef3c1573b1cf596b7b0c57021a364c79"
+    },
+    {
+      "path": "data/company.json",
+      "bytes": 16925,
+      "sha256": "e66cf200a4ec4dc2dface2093b6b1c0301eef76635de064f6055c68aeb406ad3"
+    },
+    {
+      "path": "data/editorial.json",
+      "bytes": 7358,
+      "sha256": "bda015c7c319351c8fbc7b5d52b0dc673d3bd1250172a946d578a1733e84a7d9"
+    },
+    {
+      "path": "data/finance.json",
+      "bytes": 22359,
+      "sha256": "0a70eef78d59fa31cd3f8520bd1a81792c2fdaf7a15e6f4b123a1dac7885b36e"
+    },
+    {
+      "path": "data/global.json",
+      "bytes": 56725,
+      "sha256": "22e39ae0f0e4a4720efea01ac1dcdaaf8c9ffca94de159f8b44255e7eb34380c"
+    },
+    {
+      "path": "data/pipeline.json",
+      "bytes": 38851,
+      "sha256": "cc3c7403a06bab2ac085cfe873348f61de7570f5702751b1ae5571fe9af0a6cd"
+    },
+    {
+      "path": "dist/UPDATE_GUIDE.md",
+      "bytes": 5559,
+      "sha256": "51203ee94f6a438cff386a17edc8b0c57aabcbb1ff003886813964885b0cbf42"
+    },
+    {
+      "path": "dist/app.js",
+      "bytes": 73395,
+      "sha256": "751655e61bf116b096d2ee39b5e8b36f2bc5481729717b1d2f4e8b555d1f2179"
+    },
+    {
+      "path": "dist/data/research.json",
+      "bytes": 192848,
+      "sha256": "f965366886795517dad7f83625d049ee1ae5f927370e1e1c1c2e15d754385ec3"
+    },
+    {
+      "path": "dist/favicon.svg",
+      "bytes": 247,
+      "sha256": "a02e00c99e2d565145e8639f566a3073f315f98c7e4d6818f94e96a7c4cff95c"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 2719,
+      "sha256": "610881c9176fafb5b90978bb1af3ad4300283c28a5d2bf5f3e046e23f56f734a"
+    },
+    {
+      "path": "dist/model.js",
+      "bytes": 7845,
+      "sha256": "1c2c89b7ce979c56e5cb9d49c32c3bc73ce2f46587c2fdd48db5172bc62343d9"
+    },
+    {
+      "path": "dist/styles.css",
+      "bytes": 28882,
+      "sha256": "9122c5a43c907f97c2754617b662a66d439ee88045090a48943f744c3010d2bc"
+    },
+    {
+      "path": "package.json",
+      "bytes": 176,
+      "sha256": "b662e6e8fc01fe7d388df9ce26a572ab20e8ceccbb4a0520a3610dc12f89a72b"
+    },
+    {
+      "path": "research/reference-review.md",
+      "bytes": 2522,
+      "sha256": "4729476f975ea1c2157e5448ed7b02dac0568b0273525dd255cef07dc81697d5"
+    },
+    {
+      "path": "research/verification.md",
+      "bytes": 2161,
+      "sha256": "bac563a92ee7a080aaf19d23a0e804bb2f19180821b6716661d5d2562f4bd191"
+    },
+    {
+      "path": "scripts/build-data.mjs",
+      "bytes": 2517,
+      "sha256": "e9c1e7109080776074c852e17c57db635b57ccef5f7be5152442dff9bc78f8a6"
+    },
+    {
+      "path": "scripts/validate.mjs",
+      "bytes": 2920,
+      "sha256": "b64b9be9eb176a3ecf21bf08a3d2091cb4d2a147cac843e0b2afbb4cb7389d91"
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "bytes": 3269,
+      "sha256": "31194dad8bc32f4195f203dc70a4e6d74d7a144127527e64e62c157b0770430a"
+    }
+  ],
+  "priorDeploymentComparison": [
+    {
+      "path": "dist/data/research.json",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/index.html",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/styles.css",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/UPDATE_GUIDE.md",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/favicon.svg",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/model.js",
+      "byte_identical": true
+    },
+    {
+      "path": "dist/app.js",
+      "byte_identical": true
+    }
+  ],
+  "addedDeliveryFiles": [
+    "PORTABLE_GUIDE.md",
+    "SOURCE_PROVENANCE.json",
+    "EXPORT_VERIFICATION.md",
+    "SHA256SUMS.txt"
+  ]
+}

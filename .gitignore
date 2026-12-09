@@ -1,0 +1,7 @@
+research/*
+!research/reference-review.md
+!research/verification.md
+node_modules/
+*.tar.gz
+*.tar
+.DS_Store

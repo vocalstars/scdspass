@@ -1,0 +1,6 @@
+{
+  "name": "scd-evidence-research",
+  "private": true,
+  "type": "module",
+  "scripts": { "check": "node scripts/validate.mjs", "test": "node --test tests/model.test.mjs" }
+}
